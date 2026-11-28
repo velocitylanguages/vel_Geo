@@ -19047,7 +19047,28 @@
       "transliteration": "Dilit gnahav, kargi?",
       "category": "Time",
       "generated_at": "2026-11-28T08:23:03.080173"
+    },
+    {
+      "english": "Go straight, and you’ll see it soon.",
+      "georgian": "წინ იარეთ, მალე დაინახავთ.",
+      "transliteration": "Tsin iaret, mal a dainakhavt.",
+      "category": "Directions",
+      "generated_at": "2026-11-28T17:12:08.932197"
+    },
+    {
+      "english": "Turn left, and keep walking steadily.",
+      "georgian": "მარცხნივ მოუხვიეთ და გააგრძელეთ მშვიდად.",
+      "transliteration": "Marckhniv moukhviet da gaagrdzelt misht viad.",
+      "category": "Directions",
+      "generated_at": "2026-11-28T17:12:08.932208"
+    },
+    {
+      "english": "Walk a bit forward, then stop.",
+      "georgian": "ოდნავ წინ იარეთ, მერე გაჩერდით.",
+      "transliteration": "Odnav tsin iaret, mere gachd ardit.",
+      "category": "Directions",
+      "generated_at": "2026-11-28T17:12:08.932210"
     }
   ],
-  "last_updated": "2026-11-28T08:23:03.080175"
+  "last_updated": "2026-11-28T17:12:08.932212"
 }
