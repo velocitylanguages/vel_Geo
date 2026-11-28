@@ -19068,7 +19068,28 @@
       "transliteration": "Odnav tsin iaret, mere gachd ardit.",
       "category": "Directions",
       "generated_at": "2026-11-28T17:12:08.932210"
+    },
+    {
+      "english": "Hi, how’s your day going today?",
+      "georgian": "გამარჯობა, როგორ მიდის დღე?",
+      "transliteration": "Gamardjoba, rog-or midis dge?",
+      "category": "Home",
+      "generated_at": "2026-11-28T22:36:26.504883"
+    },
+    {
+      "english": "Please speak a bit slower, okay?",
+      "georgian": "გთხოვ, ცოტა ნელა ილაპარაკე, კარგი?",
+      "transliteration": "Gtxov, cota nela ilaparaqe, kargi?",
+      "category": "Home",
+      "generated_at": "2026-11-28T22:36:26.504894"
+    },
+    {
+      "english": "Where did you put your phone?",
+      "georgian": "სად დადგი შენი ტელეფონი?",
+      "transliteration": "Sad dadgi sheni teleftoni?",
+      "category": "Home",
+      "generated_at": "2026-11-28T22:36:26.504896"
     }
   ],
-  "last_updated": "2026-11-28T17:12:08.932212"
+  "last_updated": "2026-11-28T22:36:26.504898"
 }
