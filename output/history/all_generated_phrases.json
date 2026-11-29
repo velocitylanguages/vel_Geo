@@ -19089,7 +19089,28 @@
       "transliteration": "Sad dadgi sheni teleftoni?",
       "category": "Home",
       "generated_at": "2026-11-28T22:36:26.504896"
+    },
+    {
+      "english": "Where is the bus stop, please?",
+      "georgian": "სად არის ავტობუსის გაჩერება, გთხოვთ?",
+      "transliteration": "Sad aris avtobusis gaçereba, gtʃovpt?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T07:54:55.113242"
+    },
+    {
+      "english": "How much is a metro ride?",
+      "georgian": "რამდენია მეტროთი მგზავრობა?",
+      "transliteration": "Ramdenia metroti mgzavroba?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T07:54:55.113255"
+    },
+    {
+      "english": "Does this route go to the center?",
+      "georgian": "ეს მარშრუტი მიდის ცენტრში?",
+      "transliteration": "Es marshruti midis tsentrshi?",
+      "category": "Travel",
+      "generated_at": "2026-11-29T07:54:55.113257"
     }
   ],
-  "last_updated": "2026-11-28T22:36:26.504898"
+  "last_updated": "2026-11-29T07:54:55.113259"
 }
