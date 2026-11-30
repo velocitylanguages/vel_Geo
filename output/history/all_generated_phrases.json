@@ -19152,7 +19152,28 @@
       "transliteration": "Rotsa gchirdeba, yoveltvis chndebi",
       "category": "Friendship",
       "generated_at": "2026-11-29T22:52:37.473980"
+    },
+    {
+      "english": "Thanks for helping me today, really.",
+      "georgian": "მადლობა, რომ დღეს ასე დამეხმარეთ.",
+      "transliteration": "Madloba, rom dghes ase damekha hertet",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T08:57:45.186239"
+    },
+    {
+      "english": "Thank you, that was so clear.",
+      "georgian": "გმადლობთ, ისეთი გასაგები იყო.",
+      "transliteration": "Gamadlobt, iseTi gasagebi iyo",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T08:57:45.186254"
+    },
+    {
+      "english": "I appreciate your calm, everyday examples.",
+      "georgian": "მადლობა მშვიდი, ყოველდღიური მაგალითებისთვის.",
+      "transliteration": "Madloba mshvidi, qovelgiuri magalitebistvis",
+      "category": "Gratitude",
+      "generated_at": "2026-11-30T08:57:45.186255"
     }
   ],
-  "last_updated": "2026-11-29T22:52:37.473982"
+  "last_updated": "2026-11-30T08:57:45.186258"
 }
