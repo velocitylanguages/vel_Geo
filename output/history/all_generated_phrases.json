@@ -19173,7 +19173,28 @@
       "transliteration": "Madloba mshvidi, qovelgiuri magalitebistvis",
       "category": "Gratitude",
       "generated_at": "2026-11-30T08:57:45.186255"
+    },
+    {
+      "english": "Rabbits hop off, right into the weeds.",
+      "georgian": "კურდღელი ხტუნავს, მაშინვე ბუჩქებში.",
+      "transliteration": "Kurddgheli hxtunavs, mainve buskhebshi.",
+      "category": "Animals",
+      "generated_at": "2026-11-30T21:41:11.816595"
+    },
+    {
+      "english": "A hedgehog rolls up, hiding from noise.",
+      "georgian": "მოძრაობს ზღარბი, ხმაურისგან ებღაუჭება.",
+      "transliteration": "Mozhraobs zgarbi, mkh'aurisgan ebaghaach‘eba.",
+      "category": "Animals",
+      "generated_at": "2026-11-30T21:41:11.816608"
+    },
+    {
+      "english": "Sparrows flutter down, then argue loudly.",
+      "georgian": "ბეღურები ჩამოფრინდებიან, მერე ხმამაღლა ჩხუბობენ.",
+      "transliteration": "Beru'rebi chamofrindebian, mere khmamaghla chkhuboben.",
+      "category": "Animals",
+      "generated_at": "2026-11-30T21:41:11.816609"
     }
   ],
-  "last_updated": "2026-11-30T08:57:45.186258"
+  "last_updated": "2026-11-30T21:41:11.816611"
 }
