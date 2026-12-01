@@ -19215,7 +19215,28 @@
       "transliteration": "Chacere pasuxi, mere gadaamocme",
       "category": "Education",
       "generated_at": "2026-12-01T07:15:53.911212"
+    },
+    {
+      "english": "Hey, welcome to Georgian class today.",
+      "georgian": "ჰეი, მოგესალმებით ქართულ გაკვეთილზე დღეს.",
+      "transliteration": "Hei, mogesalmebit kartul gakvetilze dges",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T16:36:23.980610"
+    },
+    {
+      "english": "Hi! Let’s practice a few simple phrases.",
+      "georgian": "გამარჯობა! მოდი, რამდენიმე მარტივ ფრაზას ვივარჯიშოთ.",
+      "transliteration": "Gamardjoba! Modi, ramdenime martiv frazas vivarjishot",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T16:36:23.980625"
+    },
+    {
+      "english": "Good morning, how’s it going today?",
+      "georgian": "დილა მშვიდობისა, როგორ მიდის დღეს?",
+      "transliteration": "Dila mshvidobisa, rogora mdis dges",
+      "category": "Greetings",
+      "generated_at": "2026-12-01T16:36:23.980626"
     }
   ],
-  "last_updated": "2026-12-01T07:15:53.911214"
+  "last_updated": "2026-12-01T16:36:23.980628"
 }
