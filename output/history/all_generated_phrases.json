@@ -19194,7 +19194,28 @@
       "transliteration": "Beru'rebi chamofrindebian, mere khmamaghla chkhuboben.",
       "category": "Animals",
       "generated_at": "2026-11-30T21:41:11.816609"
+    },
+    {
+      "english": "Let’s review what we learned yesterday.",
+      "georgian": "მოდით, გუშინ ნასწავლი გადავიმეოროთ.",
+      "transliteration": "Modit, gushin naswavli gadavimeoret",
+      "category": "Education",
+      "generated_at": "2026-12-01T07:15:53.911197"
+    },
+    {
+      "english": "Try saying it out loud once.",
+      "georgian": "ერთხელ სცადე, ხმამაღლა თქვა.",
+      "transliteration": "Ertxel scade, xmadmagla tkmda",
+      "category": "Education",
+      "generated_at": "2026-12-01T07:15:53.911210"
+    },
+    {
+      "english": "Write the answer, then check it.",
+      "georgian": "ჩაწერე პასუხი, მერე გადაამოწმე.",
+      "transliteration": "Chacere pasuxi, mere gadaamocme",
+      "category": "Education",
+      "generated_at": "2026-12-01T07:15:53.911212"
     }
   ],
-  "last_updated": "2026-11-30T21:41:11.816611"
+  "last_updated": "2026-12-01T07:15:53.911214"
 }
