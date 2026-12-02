@@ -19278,7 +19278,28 @@
       "transliteration": "Tsvniani dzalian tsxarea, martla?",
       "category": "Food",
       "generated_at": "2026-12-02T14:07:27.868198"
+    },
+    {
+      "english": "Can we listen to this track again?",
+      "georgian": "შეგვიძლია ეს ტრეკი კიდევ მოვუსმინოთ?",
+      "transliteration": "Shegzlia es treki kvla movusminot",
+      "category": "Music",
+      "generated_at": "2026-12-02T22:50:22.348344"
+    },
+    {
+      "english": "This song feels like Friday evening.",
+      "georgian": "ეს სიმღერა პარასკევის საღამოს ჰგავს.",
+      "transliteration": "Es simghera paraskevis sagamos hgavs",
+      "category": "Music",
+      "generated_at": "2026-12-02T22:50:22.348360"
+    },
+    {
+      "english": "Play it softly, I’m working now.",
+      "georgian": "ჩაიწიე ცოტათი, ახლა ვმუშაობ.",
+      "transliteration": "Chaiwie cotat, axla vmushaob",
+      "category": "Music",
+      "generated_at": "2026-12-02T22:50:22.348362"
     }
   ],
-  "last_updated": "2026-12-02T14:07:27.868200"
+  "last_updated": "2026-12-02T22:50:22.348363"
 }
