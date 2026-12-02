@@ -19257,7 +19257,28 @@
       "transliteration": "Chemi ghimili bunebrivad modis dghes",
       "category": "Happiness",
       "generated_at": "2026-12-02T06:09:11.629834"
+    },
+    {
+      "english": "Please pass the napkins, if you can.",
+      "georgian": "გთხოვთ, ხელსახოცები მომაწოდეთ, თუ შეიძლება.",
+      "transliteration": "Gtxovlot, khelshatskebi mogapododet, tu sheidzleba",
+      "category": "Food",
+      "generated_at": "2026-12-02T14:07:27.868183"
+    },
+    {
+      "english": "Could I get a plate, please?",
+      "georgian": "შემომიტანეთ თეფში, გთხოვთ.",
+      "transliteration": "She-moditanet tapshi, gtqovlot",
+      "category": "Food",
+      "generated_at": "2026-12-02T14:07:27.868197"
+    },
+    {
+      "english": "Is this soup spicy, like, really?",
+      "georgian": "წვნიანი ძალიან ცხარეა, მართლა?",
+      "transliteration": "Tsvniani dzalian tsxarea, martla?",
+      "category": "Food",
+      "generated_at": "2026-12-02T14:07:27.868198"
     }
   ],
-  "last_updated": "2026-12-02T06:09:11.629835"
+  "last_updated": "2026-12-02T14:07:27.868200"
 }
