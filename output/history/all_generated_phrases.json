@@ -19299,7 +19299,28 @@
       "transliteration": "Chaiwie cotat, axla vmushaob",
       "category": "Music",
       "generated_at": "2026-12-02T22:50:22.348362"
+    },
+    {
+      "english": "Mom, can we go outside today?",
+      "georgian": "დედა, დღეს გარეთ გავიდეთ?",
+      "transliteration": "Deda, dnes gareT gavidet?",
+      "category": "Family",
+      "generated_at": "2026-12-03T10:38:57.460122"
+    },
+    {
+      "english": "Dad, help me find my keys.",
+      "georgian": "მამა, დამეხმარე გასაღებების პოვნაში.",
+      "transliteration": "Mama, daexmare gasaRebiebis povnashi",
+      "category": "Family",
+      "generated_at": "2026-12-03T10:38:57.460136"
+    },
+    {
+      "english": "Grandpa, tell me something new.",
+      "georgian": "ბაბუ, მითხარი რაღაც ახალი.",
+      "transliteration": "Babuu, mitxari raRac axali",
+      "category": "Family",
+      "generated_at": "2026-12-03T10:38:57.460137"
     }
   ],
-  "last_updated": "2026-12-02T22:50:22.348363"
+  "last_updated": "2026-12-03T10:38:57.460138"
 }
