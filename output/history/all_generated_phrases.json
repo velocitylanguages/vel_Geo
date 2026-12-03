@@ -19320,7 +19320,28 @@
       "transliteration": "Babuu, mitxari raRac axali",
       "category": "Family",
       "generated_at": "2026-12-03T10:38:57.460137"
+    },
+    {
+      "english": "The river keeps going, no stop.",
+      "georgian": "მდინარე მიდის და არ ჩერდება.",
+      "transliteration": "Mdinare midis da ar cherdeba",
+      "category": "Nature",
+      "generated_at": "2026-12-03T18:29:27.437767"
+    },
+    {
+      "english": "The wind moves the leaves around.",
+      "georgian": "ქარი ფოთლებს აქეთ-იქით ატრიალებს.",
+      "transliteration": "Kari potlebs aket-ikit atrialebs",
+      "category": "Nature",
+      "generated_at": "2026-12-03T18:29:27.437784"
+    },
+    {
+      "english": "I step outside, and it feels fresh.",
+      "georgian": "გავდივარ გარეთ, და ისეთი სუფთაა.",
+      "transliteration": "Gavadivar gareT, da iseTi supTaa",
+      "category": "Nature",
+      "generated_at": "2026-12-03T18:29:27.437787"
     }
   ],
-  "last_updated": "2026-12-03T10:38:57.460138"
+  "last_updated": "2026-12-03T18:29:27.437789"
 }
