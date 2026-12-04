@@ -19341,7 +19341,28 @@
       "transliteration": "Gavadivar gareT, da iseTi supTaa",
       "category": "Nature",
       "generated_at": "2026-12-03T18:29:27.437787"
+    },
+    {
+      "english": "That sky-blue wall looks so calm.",
+      "georgian": "ეს ცისფერი კედელი ძალიან მშვიდად გამოიყურება.",
+      "transliteration": "Es tsisperi kedeli dzalian mishvidad ikhiureba",
+      "category": "Colors",
+      "generated_at": "2026-12-04T01:26:56.874118"
+    },
+    {
+      "english": "The rose-pink dress is super pretty.",
+      "georgian": "ვარდისფერი კაბა ძალიან ლამაზია.",
+      "transliteration": "Vardisperi kaba dzalian lazaia",
+      "category": "Colors",
+      "generated_at": "2026-12-04T01:26:56.874136"
+    },
+    {
+      "english": "Your scarf looks rich, deep purple.",
+      "georgian": "შენი შარფი ძალიან მდიდრულად, ღრმა იისფერია.",
+      "transliteration": "Sheni sharpi dzalian midrulad, ghdrukhaisferia",
+      "category": "Colors",
+      "generated_at": "2026-12-04T01:26:56.874138"
     }
   ],
-  "last_updated": "2026-12-03T18:29:27.437789"
+  "last_updated": "2026-12-04T01:26:56.874140"
 }
