@@ -19362,7 +19362,28 @@
       "transliteration": "Sheni sharpi dzalian midrulad, ghdrukhaisferia",
       "category": "Colors",
       "generated_at": "2026-12-04T01:26:56.874138"
+    },
+    {
+      "english": "Keep going, even if it feels messy.",
+      "georgian": "გაგრძელე, თუ ცოტა არეულადაც მოგდის.",
+      "transliteration": "Gagegrdze, thu dzali arulad ats mogdis.",
+      "category": "Success",
+      "generated_at": "2026-12-04T17:25:54.183133"
+    },
+    {
+      "english": "Just one sentence, then another.",
+      "georgian": "ერთი წინადადება, მერე კიდევ ერთი.",
+      "transliteration": "Erti tsinadadeba, mere kidev ert-i.",
+      "category": "Success",
+      "generated_at": "2026-12-04T17:25:54.183154"
+    },
+    {
+      "english": "Start calm, and it gets easier.",
+      "georgian": "დაიწყე მშვიდად, და მერე უადვილდება.",
+      "transliteration": "Da iwy-e mshvidad, da mere uadvildeba.",
+      "category": "Success",
+      "generated_at": "2026-12-04T17:25:54.183156"
     }
   ],
-  "last_updated": "2026-12-04T01:26:56.874140"
+  "last_updated": "2026-12-04T17:25:54.183159"
 }
