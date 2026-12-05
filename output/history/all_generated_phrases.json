@@ -19446,7 +19446,28 @@
       "transliteration": "Roca ar ic’i, hkitx’e da martali iyavi",
       "category": "Wisdom",
       "generated_at": "2026-12-05T17:30:41.728132"
+    },
+    {
+      "english": "This soup is really good, thank you.",
+      "georgian": "ეს სუპი ძალიან გემრიელია, მადლობა.",
+      "transliteration": "Es supi dzalian gemriელია, madloba",
+      "category": "Food",
+      "generated_at": "2026-12-05T22:49:03.377630"
+    },
+    {
+      "english": "How much is this bread, please?",
+      "georgian": "რამდენია ეს პური, გთხოვთ?",
+      "transliteration": "Ramdenia es puri, gtzhovt",
+      "category": "Food",
+      "generated_at": "2026-12-05T22:49:03.377644"
+    },
+    {
+      "english": "I’ll try the salad, please.",
+      "georgian": "მე სალათს მოვსინჯავ, გთხოვთ.",
+      "transliteration": "Me salats movsinjav, gtzhovt",
+      "category": "Food",
+      "generated_at": "2026-12-05T22:49:03.377646"
     }
   ],
-  "last_updated": "2026-12-05T17:30:41.728134"
+  "last_updated": "2026-12-05T22:49:03.377649"
 }
