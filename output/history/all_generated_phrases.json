@@ -19404,7 +19404,28 @@
       "transliteration": "Akhla tsivi n iavi u bervs.",
       "category": "Weather",
       "generated_at": "2026-12-04T23:31:00.600350"
+    },
+    {
+      "english": "I have one good idea right now.",
+      "georgian": "ახლა ერთი კარგი იდეა მაქვს.",
+      "transliteration": "Akhla ert’i k’argi ide’a makvs’.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T08:22:10.974704"
+    },
+    {
+      "english": "I’ll need two minutes, just wait.",
+      "georgian": "ორი წუთი დამჭირდება, ცოტა მოიცადე.",
+      "transliteration": "Ori twut’i damchirdeba, tsota moisade.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T08:22:10.974716"
+    },
+    {
+      "english": "Give me three of those, please.",
+      "georgian": "მომეცი სამი ცალი, გთხოვ.",
+      "transliteration": "Momitse sami ts’ali, gtshov.",
+      "category": "Numbers",
+      "generated_at": "2026-12-05T08:22:10.974718"
     }
   ],
-  "last_updated": "2026-12-04T23:31:00.600352"
+  "last_updated": "2026-12-05T08:22:10.974720"
 }
