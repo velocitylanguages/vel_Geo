@@ -19467,7 +19467,28 @@
       "transliteration": "Me salats movsinjav, gtzhovt",
       "category": "Food",
       "generated_at": "2026-12-05T22:49:03.377646"
+    },
+    {
+      "english": "Repeat it after me, please.",
+      "georgian": "გაიმეორე ჩემთან ერთად, გთხოვ.",
+      "transliteration": "Gaimeore chemtan ertad, gthov.",
+      "category": "Education",
+      "generated_at": "2026-12-06T08:05:18.311893"
+    },
+    {
+      "english": "Say it again, a bit easier.",
+      "georgian": "ისევ თქვი, ცოტა უფრო მარტივად.",
+      "transliteration": "Isev tskvi, cota ufro martivad.",
+      "category": "Education",
+      "generated_at": "2026-12-06T08:05:18.311907"
+    },
+    {
+      "english": "Write it down, then look away.",
+      "georgian": "ჩაწერე, მერე ცოტა გვერდზე გაიხედე.",
+      "transliteration": "Chawere, mere cota gverdsze gaikhede.",
+      "category": "Education",
+      "generated_at": "2026-12-06T08:05:18.311908"
     }
   ],
-  "last_updated": "2026-12-05T22:49:03.377649"
+  "last_updated": "2026-12-06T08:05:18.311910"
 }
