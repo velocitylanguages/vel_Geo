@@ -19488,7 +19488,28 @@
       "transliteration": "Chawere, mere cota gverdsze gaikhede.",
       "category": "Education",
       "generated_at": "2026-12-06T08:05:18.311908"
+    },
+    {
+      "english": "Dad, can we go for a walk?",
+      "georgian": "მამა, შეგვიძლია სასეირნოდ წავიდეთ?",
+      "transliteration": "Mapa, shegvidzliaa saesirnod tsavideT?",
+      "category": "Family",
+      "generated_at": "2026-12-06T17:27:54.168506"
+    },
+    {
+      "english": "Mom, the weather feels perfect today.",
+      "georgian": "დედა, დღეს ისეთი კარგი ამინდია.",
+      "transliteration": "Dea, dges iseTi kargi amindia.",
+      "category": "Family",
+      "generated_at": "2026-12-06T17:27:54.168525"
+    },
+    {
+      "english": "Grandma, tell me what you cooked.",
+      "georgian": "ბებიავ, რას ამზადებდით დღეს?",
+      "transliteration": "Bebiav, ras amzadebdit dges?",
+      "category": "Family",
+      "generated_at": "2026-12-06T17:27:54.168526"
     }
   ],
-  "last_updated": "2026-12-06T08:05:18.311910"
+  "last_updated": "2026-12-06T17:27:54.168528"
 }
