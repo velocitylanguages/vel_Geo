@@ -19551,7 +19551,28 @@
       "transliteration": "Modit visaubrot, danarcheni gaviqydes",
       "category": "Love",
       "generated_at": "2026-12-07T08:53:08.156823"
+    },
+    {
+      "english": "Where can I buy fresh bread today?",
+      "georgian": "სად იყიდება ახალი პური დღეს?",
+      "transliteration": "Sad iyideba axali puri dghes?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T22:14:31.892978"
+    },
+    {
+      "english": "How much does this jam cost?",
+      "georgian": "რამდენი ღირს ეს ჯემი?",
+      "transliteration": "Ramdeni ghirs es jemi?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T22:14:31.892991"
+    },
+    {
+      "english": "Do you have this in red?",
+      "georgian": "აქ ხომ არ არის ეს წითელი?",
+      "transliteration": "Akhom ar aris es tsiteli?",
+      "category": "Shopping",
+      "generated_at": "2026-12-07T22:14:31.892993"
     }
   ],
-  "last_updated": "2026-12-07T08:53:08.156825"
+  "last_updated": "2026-12-07T22:14:31.892995"
 }
