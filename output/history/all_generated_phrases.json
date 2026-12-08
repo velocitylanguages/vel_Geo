@@ -19572,7 +19572,28 @@
       "transliteration": "Akhom ar aris es tsiteli?",
       "category": "Shopping",
       "generated_at": "2026-12-07T22:14:31.892993"
+    },
+    {
+      "english": "Thank you for helping me today.",
+      "georgian": "მადლობა, რომ დღეს დამეხმარე.",
+      "transliteration": "Madloba, rom dghes damekhmare.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T05:25:19.000171"
+    },
+    {
+      "english": "I really appreciate your explanations.",
+      "georgian": "ძალიან ვაფასებ შენს ახსნას.",
+      "transliteration": "Dzalian vafaseb shens axsna-s.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T05:25:19.000186"
+    },
+    {
+      "english": "Thanks for being patient with me.",
+      "georgian": "მომითმინე, მადლობა.",
+      "transliteration": "Motmi-ne, madloba.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-08T05:25:19.000188"
     }
   ],
-  "last_updated": "2026-12-07T22:14:31.892995"
+  "last_updated": "2026-12-08T05:25:19.000189"
 }
