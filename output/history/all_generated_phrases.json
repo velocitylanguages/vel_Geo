@@ -19593,7 +19593,28 @@
       "transliteration": "Motmi-ne, madloba.",
       "category": "Gratitude",
       "generated_at": "2026-12-08T05:25:19.000188"
+    },
+    {
+      "english": "Play something calm, please, right now.",
+      "georgian": "დამიკარი, გთხოვ, ცოტა მშვიდი მუსიკა ახლა.",
+      "transliteration": "Damik’ari, gtxov, cota mshvidi musika axla.",
+      "category": "Music",
+      "generated_at": "2026-12-08T11:13:16.983291"
+    },
+    {
+      "english": "Can you put on your favorite track?",
+      "georgian": "შეგიძლია ჩართო შენი საყვარელი სიმღერა?",
+      "transliteration": "Shegidzlia chat’aro sheni sayvareli simghera?",
+      "category": "Music",
+      "generated_at": "2026-12-08T11:13:16.983303"
+    },
+    {
+      "english": "This melody is really getting me.",
+      "georgian": "ეს მელოდია მართლა მიტყდება.",
+      "transliteration": "Es melod’ia mart’la mit’kdeba.",
+      "category": "Music",
+      "generated_at": "2026-12-08T11:13:16.983305"
     }
   ],
-  "last_updated": "2026-12-08T05:25:19.000189"
+  "last_updated": "2026-12-08T11:13:16.983307"
 }
