@@ -19677,7 +19677,28 @@
       "transliteration": "Dghes kargad var, da es m qofnis",
       "category": "Happiness",
       "generated_at": "2026-12-09T11:56:27.298842"
+    },
+    {
+      "english": "Is this line going to Tbilisi Center?",
+      "georgian": "ეს ხაზი ხომ მიდის თბილისის ცენტრში?",
+      "transliteration": "Es khazi khom midis tbilisis tsentrshi?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T23:42:46.016468"
+    },
+    {
+      "english": "Which platform does the train use?",
+      "georgian": "რომელი პერონი მიდის მატარებელს?",
+      "transliteration": "Romeli peroni midis matarabels?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T23:42:46.016486"
+    },
+    {
+      "english": "How much is the ride to Rustaveli?",
+      "georgian": "რამდენია მგზავრობა რუსთაველამდე?",
+      "transliteration": "Ramdenia mgzavroba rustavelamde?",
+      "category": "Travel",
+      "generated_at": "2026-12-09T23:42:46.016487"
     }
   ],
-  "last_updated": "2026-12-09T11:56:27.298844"
+  "last_updated": "2026-12-09T23:42:46.016489"
 }
