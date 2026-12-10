@@ -19719,7 +19719,28 @@
       "transliteration": "Abazana derepnisk bolosaa.",
       "category": "Home",
       "generated_at": "2026-12-10T06:27:10.795016"
+    },
+    {
+      "english": "What time is it, right now?",
+      "georgian": "სასწრაფოდ, რამდენია დრო ახლა?",
+      "transliteration": "Satsrafod, ramdenia dro axla?",
+      "category": "Time",
+      "generated_at": "2026-12-10T14:50:28.129502"
+    },
+    {
+      "english": "Can you tell me the time, please?",
+      "georgian": "მითხარი, გთხოვ, რომელი საათია.",
+      "transliteration": "Migtkhari, gtxov, romeli saatia.",
+      "category": "Time",
+      "generated_at": "2026-12-10T14:50:28.129515"
+    },
+    {
+      "english": "We should meet at six.",
+      "georgian": "მეექვსეზე შევხვდეთ, კარგი?",
+      "transliteration": "Meekvseze shevkhvdet, kargi?",
+      "category": "Time",
+      "generated_at": "2026-12-10T14:50:28.129516"
     }
   ],
-  "last_updated": "2026-12-10T06:27:10.795017"
+  "last_updated": "2026-12-10T14:50:28.129518"
 }
