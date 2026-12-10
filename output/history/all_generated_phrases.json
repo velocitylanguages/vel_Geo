@@ -19698,7 +19698,28 @@
       "transliteration": "Ramdenia mgzavroba rustavelamde?",
       "category": "Travel",
       "generated_at": "2026-12-09T23:42:46.016487"
+    },
+    {
+      "english": "Good morning, come in, please.",
+      "georgian": "დილა მშვიდობისა, შემოდი, გთხოვ.",
+      "transliteration": "Dila mshvidobisa, shemodi, gtxov.",
+      "category": "Home",
+      "generated_at": "2026-12-10T06:27:10.794998"
+    },
+    {
+      "english": "Please take your shoes off here.",
+      "georgian": "აქ ფეხსაცმელი გაიხადე, გთხოვ.",
+      "transliteration": "Aq pexscmeli gaikhade, gtxov.",
+      "category": "Home",
+      "generated_at": "2026-12-10T06:27:10.795013"
+    },
+    {
+      "english": "The bathroom is down the hall.",
+      "georgian": "აბაზანა დერეფნის ბოლოსაა.",
+      "transliteration": "Abazana derepnisk bolosaa.",
+      "category": "Home",
+      "generated_at": "2026-12-10T06:27:10.795016"
     }
   ],
-  "last_updated": "2026-12-09T23:42:46.016489"
+  "last_updated": "2026-12-10T06:27:10.795017"
 }
