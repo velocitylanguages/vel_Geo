@@ -19740,7 +19740,28 @@
       "transliteration": "Meekvseze shevkhvdet, kargi?",
       "category": "Time",
       "generated_at": "2026-12-10T14:50:28.129516"
+    },
+    {
+      "english": "The dog sniffs the ground, then sits.",
+      "georgian": "ძაღლი მიწას ყნოსავს, მერე ჯდება.",
+      "transliteration": "Dzaghli mitsas knosavs, mere jadjda.",
+      "category": "Animals",
+      "generated_at": "2026-12-11T02:00:06.953830"
+    },
+    {
+      "english": "A cat stretches out, on the sofa.",
+      "georgian": "კატა იწელება დივანზე.",
+      "transliteration": "Kata iweləba divanze.",
+      "category": "Animals",
+      "generated_at": "2026-12-11T02:00:06.953843"
+    },
+    {
+      "english": "The bird lands near you, chirping.",
+      "georgian": "ჩიტი შენთან ჯდება, ჩივის.",
+      "transliteration": "Chiti shentan jadjda, chivs.",
+      "category": "Animals",
+      "generated_at": "2026-12-11T02:00:06.953845"
     }
   ],
-  "last_updated": "2026-12-10T14:50:28.129518"
+  "last_updated": "2026-12-11T02:00:06.953848"
 }
