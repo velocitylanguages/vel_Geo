@@ -19782,7 +19782,28 @@
       "transliteration": "Kargad daicheire, dzalian tsqraphad!",
       "category": "Sports",
       "generated_at": "2026-12-11T08:13:05.047278"
+    },
+    {
+      "english": "Go straight ahead, and don’t rush.",
+      "georgian": "წინ, პირდაპირ მიდი, ნუ იჩქარებ.",
+      "transliteration": "Tsin, pirdapir mappdi, nu ichqareb",
+      "category": "Directions",
+      "generated_at": "2026-12-11T15:42:38.025361"
+    },
+    {
+      "english": "At the light, turn left gently.",
+      "georgian": "შუქნიშანთან მარჯვნივ კი არა, მარცხნივ მოუხვიე.",
+      "transliteration": "Shuqnishanthan mardzvnit ki ara, marcxniv moukhvie",
+      "category": "Directions",
+      "generated_at": "2026-12-11T15:42:38.025379"
+    },
+    {
+      "english": "Keep to the right side here.",
+      "georgian": "აქ მარჯვნივ მხარეს გაჰყევი.",
+      "transliteration": "Aq mardzhniv mxares gahyve",
+      "category": "Directions",
+      "generated_at": "2026-12-11T15:42:38.025380"
     }
   ],
-  "last_updated": "2026-12-11T08:13:05.047280"
+  "last_updated": "2026-12-11T15:42:38.025381"
 }
