@@ -19845,7 +19845,28 @@
       "transliteration": "Dzabuli var, mkhdrеbi ver meshveba",
       "category": "Emotions",
       "generated_at": "2026-12-12T08:25:27.103497"
+    },
+    {
+      "english": "How’s your body feeling today?",
+      "georgian": "როგორ გრძნობს თავს შენი სხეული დღეს?",
+      "transliteration": "Rogor grznobs tavs sheni sxeuli dghes?",
+      "category": "Health",
+      "generated_at": "2026-12-12T15:03:16.164469"
+    },
+    {
+      "english": "Take a moment, just relax.",
+      "georgian": "ერთი წუთით, უბრალოდ დაისვენე.",
+      "transliteration": "Erti gutit, mt’lyast’ma daizvene",
+      "category": "Health",
+      "generated_at": "2026-12-12T15:03:16.164487"
+    },
+    {
+      "english": "Breathe in slowly, and unwind.",
+      "georgian": "ნელა ჩაისუნთქე და მოეშვი.",
+      "transliteration": "Nela chaisunTqe da moeshi",
+      "category": "Health",
+      "generated_at": "2026-12-12T15:03:16.164488"
     }
   ],
-  "last_updated": "2026-12-12T08:25:27.103499"
+  "last_updated": "2026-12-12T15:03:16.164490"
 }
