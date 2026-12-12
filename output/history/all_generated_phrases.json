@@ -19803,7 +19803,28 @@
       "transliteration": "Aq mardzhniv mxares gahyve",
       "category": "Directions",
       "generated_at": "2026-12-11T15:42:38.025380"
+    },
+    {
+      "english": "Hi there, welcome to learning Georgian.",
+      "georgian": "გამარჯობა, კეთილი იყოს თქვენი მობრძანება.",
+      "transliteration": "Gamotzhoba, keTili iqos tkveni mobrdzaneba",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:54:30.035272"
+    },
+    {
+      "english": "Hello! How’s it going with Georgian?",
+      "georgian": "გამარჯობა! როგორ მიდის ქართული?",
+      "transliteration": "Gamotzhoba! Rogor midis kartuli?",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:54:30.035289"
+    },
+    {
+      "english": "Hey! Let’s make today’s Georgian easy.",
+      "georgian": "ჰეი! მოდი, დღეს ქართული მარტივად გავაკეთოთ.",
+      "transliteration": "Hei! Modi, dRes kartuli martivad gavaketot",
+      "category": "Greetings",
+      "generated_at": "2026-12-12T01:54:30.035291"
     }
   ],
-  "last_updated": "2026-12-11T15:42:38.025381"
+  "last_updated": "2026-12-12T01:54:30.035292"
 }
