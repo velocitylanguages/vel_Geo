@@ -19824,7 +19824,28 @@
       "transliteration": "Hei! Modi, dRes kartuli martivad gavaketot",
       "category": "Greetings",
       "generated_at": "2026-12-12T01:54:30.035291"
+    },
+    {
+      "english": "I’m anxious, but I can handle it.",
+      "georgian": "მეშინია ცოტა, მაგრამ გავართმევ თავს.",
+      "transliteration": "Meshiniа k'ota, magram gavartmev tavs",
+      "category": "Emotions",
+      "generated_at": "2026-12-12T08:25:27.103484"
+    },
+    {
+      "english": "I’m stressed, I need a break.",
+      "georgian": "მეტყობა სტრესი, შესვენება მჭირდება.",
+      "transliteration": "Metyoba stres'i, shesveneba mk'irdeba",
+      "category": "Emotions",
+      "generated_at": "2026-12-12T08:25:27.103496"
+    },
+    {
+      "english": "I feel tense, my shoulders won’t relax.",
+      "georgian": "დაძაბული ვარ, მხრები ვერ მეშვება.",
+      "transliteration": "Dzabuli var, mkhdrеbi ver meshveba",
+      "category": "Emotions",
+      "generated_at": "2026-12-12T08:25:27.103497"
     }
   ],
-  "last_updated": "2026-12-12T01:54:30.035292"
+  "last_updated": "2026-12-12T08:25:27.103499"
 }
