@@ -19866,7 +19866,28 @@
       "transliteration": "Nela chaisunTqe da moeshi",
       "category": "Health",
       "generated_at": "2026-12-12T15:03:16.164488"
+    },
+    {
+      "english": "What’s good to eat here, please?",
+      "georgian": "რას გვირჩევთ, რომ ვჭამოთ აქ?",
+      "transliteration": "Ras gvirtschevt, rom vchamoT aq?",
+      "category": "Food",
+      "generated_at": "2026-12-13T00:32:25.260421"
+    },
+    {
+      "english": "Could I get a menu, please?",
+      "georgian": "მენიუს მომცემთ, გთხოვთ?",
+      "transliteration": "Menius momcemT, gtchovT?",
+      "category": "Food",
+      "generated_at": "2026-12-13T00:32:25.260434"
+    },
+    {
+      "english": "I’ll start with soup, please.",
+      "georgian": "პირველად წვნიანს ავიღებ, გთხოვთ.",
+      "transliteration": "Pirvelad wvnians avikheb, gtchovT.",
+      "category": "Food",
+      "generated_at": "2026-12-13T00:32:25.260436"
     }
   ],
-  "last_updated": "2026-12-12T15:03:16.164490"
+  "last_updated": "2026-12-13T00:32:25.260438"
 }
