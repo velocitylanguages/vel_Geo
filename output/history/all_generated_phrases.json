@@ -19887,7 +19887,28 @@
       "transliteration": "Pirvelad wvnians avikheb, gtchovT.",
       "category": "Food",
       "generated_at": "2026-12-13T00:32:25.260436"
+    },
+    {
+      "english": "Hey, come here for a hug.",
+      "georgian": "ჰეი, მოდი, ჩაგეხუტები.",
+      "transliteration": "Hei, modi, chagekhut'ebi",
+      "category": "Family",
+      "generated_at": "2026-12-13T06:37:35.353201"
+    },
+    {
+      "english": "Let’s clean up together, nice and easy.",
+      "georgian": "ერთად დავალაგოთ, ნელა და მშვიდად.",
+      "transliteration": "Ertad davalagოთ, nela da mshvidad",
+      "category": "Family",
+      "generated_at": "2026-12-13T06:37:35.353217"
+    },
+    {
+      "english": "We’re done here, time to rest.",
+      "georgian": "მოვრჩით, ახლა დასვენების დროა.",
+      "transliteration": "Movrtit, axla dasvenebis droa",
+      "category": "Family",
+      "generated_at": "2026-12-13T06:37:35.353219"
     }
   ],
-  "last_updated": "2026-12-13T00:32:25.260438"
+  "last_updated": "2026-12-13T06:37:35.353221"
 }
