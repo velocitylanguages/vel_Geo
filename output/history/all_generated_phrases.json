@@ -19929,7 +19929,28 @@
       "transliteration": "Nu nerviulob, ise ts'vi rogorts shegidzlia",
       "category": "Success",
       "generated_at": "2026-12-13T13:49:38.184094"
+    },
+    {
+      "english": "Hello, how much is this?",
+      "georgian": "გამარჯობა, ეს რამდენია?",
+      "transliteration": "Gamardjoba, es ramdenia?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T00:08:23.493018"
+    },
+    {
+      "english": "Can I get a smaller size?",
+      "georgian": "შეიძლება უფრო პატარა ზომა?",
+      "transliteration": "SheiZleba ufro patara zoma?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T00:08:23.493032"
+    },
+    {
+      "english": "Do you have it in black?",
+      "georgian": "აქ შავი ფერი ხომ არ გაქვთ?",
+      "transliteration": "Aq shavi p'eri khom ar gakvt?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T00:08:23.493035"
     }
   ],
-  "last_updated": "2026-12-13T13:49:38.184096"
+  "last_updated": "2026-12-14T00:08:23.493037"
 }
