@@ -19950,7 +19950,28 @@
       "transliteration": "Aq shavi p'eri khom ar gakvt?",
       "category": "Shopping",
       "generated_at": "2026-12-14T00:08:23.493035"
+    },
+    {
+      "english": "I have one minute to start.",
+      "georgian": "ერთი წუთი მაქვს დასაწყებად.",
+      "transliteration": "Erti tsut’i makvs dasatskhebeba-d",
+      "category": "Numbers",
+      "generated_at": "2026-12-14T06:44:55.132933"
+    },
+    {
+      "english": "Right now, I only need two.",
+      "georgian": "ახლა მხოლოდ ორი მჭირდება.",
+      "transliteration": "Akhl a mxolod ori mkirdeba",
+      "category": "Numbers",
+      "generated_at": "2026-12-14T06:44:55.132947"
+    },
+    {
+      "english": "Give me three, please, just now.",
+      "georgian": "მომეცი სამი, გთხოვ, ახლავე.",
+      "transliteration": "Mometsi sami, gtchov, nakhlave",
+      "category": "Numbers",
+      "generated_at": "2026-12-14T06:44:55.132948"
     }
   ],
-  "last_updated": "2026-12-14T00:08:23.493037"
+  "last_updated": "2026-12-14T06:44:55.132950"
 }
