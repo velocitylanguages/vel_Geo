@@ -19971,7 +19971,28 @@
       "transliteration": "Mometsi sami, gtchov, nakhlave",
       "category": "Numbers",
       "generated_at": "2026-12-14T06:44:55.132948"
+    },
+    {
+      "english": "The clouds drift by, calm and slow.",
+      "georgian": "ღრუბლები ნელა მიცურავენ, მშვიდად.",
+      "transliteration": "Ghrublebi nela micuraven, mishvilad.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T14:55:58.636216"
+    },
+    {
+      "english": "I step outside, and the air feels new.",
+      "georgian": "გარეთ გავდივარ, ჰაერი ახალია.",
+      "transliteration": "Gare tshavidivar, aeri akhali-a.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T14:55:58.636229"
+    },
+    {
+      "english": "Rain is coming, you can smell it.",
+      "georgian": "წვიმა მოდის, სუნი უკვე იგრძნობა.",
+      "transliteration": "Tsvima modis, suni ukve igdz-noba.",
+      "category": "Nature",
+      "generated_at": "2026-12-14T14:55:58.636231"
     }
   ],
-  "last_updated": "2026-12-14T06:44:55.132950"
+  "last_updated": "2026-12-14T14:55:58.636233"
 }
