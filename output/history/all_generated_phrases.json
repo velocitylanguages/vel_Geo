@@ -20034,7 +20034,28 @@
       "transliteration": "Chiti nazad jdesa, skamtan axlos.",
       "category": "Animals",
       "generated_at": "2026-12-15T13:00:32.035960"
+    },
+    {
+      "english": "Take an umbrella, it might rain.",
+      "georgian": "წაიღე ქოლგა, შეიძლება წვიმდეს.",
+      "transliteration": "Tsaighé k'olga, sheidzleba tsvimdes.",
+      "category": "Weather",
+      "generated_at": "2026-12-15T19:49:15.114459"
+    },
+    {
+      "english": "Right now, it’s drizzling lightly.",
+      "georgian": "ახლა წვრილად წვიმს.",
+      "transliteration": "Akhla tsvrilad tsvim s.",
+      "category": "Weather",
+      "generated_at": "2026-12-15T19:49:15.114474"
+    },
+    {
+      "english": "Thunder is rumbling in the distance.",
+      "georgian": "შორიდან ჭექა-ქუხილი ისმის.",
+      "transliteration": "Shoridan chk'ek'a-k'ukhili ismis.",
+      "category": "Weather",
+      "generated_at": "2026-12-15T19:49:15.114475"
     }
   ],
-  "last_updated": "2026-12-15T13:00:32.035962"
+  "last_updated": "2026-12-15T19:49:15.114476"
 }
