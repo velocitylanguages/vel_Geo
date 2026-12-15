@@ -20013,7 +20013,28 @@
       "transliteration": "Chade shemtsk kin mksubuqi, energia minda.",
       "category": "Music",
       "generated_at": "2026-12-15T05:39:47.290660"
+    },
+    {
+      "english": "A cat cleans its fur, calmly.",
+      "georgian": "კატა მშვიდად ისუფთავებს ბეწვს.",
+      "transliteration": "Kata mshvidad isupatebs betsvs.",
+      "category": "Animals",
+      "generated_at": "2026-12-15T13:00:32.035946"
+    },
+    {
+      "english": "The dog hears it, then looks up.",
+      "georgian": "ძაღლი გაიგებს, მერე ზემოთ იყურება.",
+      "transliteration": "Dzagli gaigebs, merе zempt itureba.",
+      "category": "Animals",
+      "generated_at": "2026-12-15T13:00:32.035958"
+    },
+    {
+      "english": "A bird lands softly, near the bench.",
+      "georgian": "ჩიტი ნაზად ჯდება, სკამთან ახლოს.",
+      "transliteration": "Chiti nazad jdesa, skamtan axlos.",
+      "category": "Animals",
+      "generated_at": "2026-12-15T13:00:32.035960"
     }
   ],
-  "last_updated": "2026-12-15T05:39:47.290661"
+  "last_updated": "2026-12-15T13:00:32.035962"
 }
