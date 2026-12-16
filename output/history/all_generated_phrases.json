@@ -20139,7 +20139,28 @@
       "transliteration": "Dges shuaddzes shevkhvdebit?",
       "category": "Time",
       "generated_at": "2026-12-16T19:08:40.734252"
+    },
+    {
+      "english": "How much is a day pass?",
+      "georgian": "რამდენია დღის ბილეთი?",
+      "transliteration": "Ramdenia dghis bileti?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T23:15:03.002239"
+    },
+    {
+      "english": "Is there a bus to the airport?",
+      "georgian": "ავიახანსკენ ხომ არ მიდის ავტობუსი?",
+      "transliteration": "Aviaxansken khom ar midis avtobusi?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T23:15:03.002253"
+    },
+    {
+      "english": "Where’s the ticket office, please?",
+      "georgian": "სადაა სალარო, გთხოვთ?",
+      "transliteration": "Sadаa salaro, gtxovt?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T23:15:03.002255"
     }
   ],
-  "last_updated": "2026-12-16T19:08:40.734254"
+  "last_updated": "2026-12-16T23:15:03.002257"
 }
