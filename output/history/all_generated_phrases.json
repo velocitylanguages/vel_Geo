@@ -20118,7 +20118,28 @@
       "transliteration": "Chumi ts'ut'ebut'ets sxvanairad migfereben shentan",
       "category": "Friendship",
       "generated_at": "2026-12-16T11:55:43.028400"
+    },
+    {
+      "english": "What time is it now, please?",
+      "georgian": "რამდენია ახლა დრო, გთხოვთ?",
+      "transliteration": "Ramdenia achla dro, gtxovt?",
+      "category": "Time",
+      "generated_at": "2026-12-16T19:08:40.734235"
+    },
+    {
+      "english": "Tell me the time, please, quickly.",
+      "georgian": "მითხარი დრო, გთხოვ, სწრაფად.",
+      "transliteration": "Mitxari dro, gtxov, swrafad.",
+      "category": "Time",
+      "generated_at": "2026-12-16T19:08:40.734249"
+    },
+    {
+      "english": "Are we meeting at noon today?",
+      "georgian": "დღეს შუადღეს შევხვდებით?",
+      "transliteration": "Dges shuaddzes shevkhvdebit?",
+      "category": "Time",
+      "generated_at": "2026-12-16T19:08:40.734252"
     }
   ],
-  "last_updated": "2026-12-16T11:55:43.028403"
+  "last_updated": "2026-12-16T19:08:40.734254"
 }
