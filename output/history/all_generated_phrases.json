@@ -20055,7 +20055,28 @@
       "transliteration": "Shoridan chk'ek'a-k'ukhili ismis.",
       "category": "Weather",
       "generated_at": "2026-12-15T19:49:15.114475"
+    },
+    {
+      "english": "Let’s practice this sentence together, now.",
+      "georgian": "მოდი, ეს წინადადება ერთად ვივარჯიშოთ.",
+      "transliteration": "M̌odi, es činadaadeba ertad vivaršišoť",
+      "category": "Education",
+      "generated_at": "2026-12-16T03:56:51.602696"
+    },
+    {
+      "english": "Can you read it out loud?",
+      "georgian": "შეგიძლია, ხმამაღლა წაიკითხო?",
+      "transliteration": "Šegidzlia, khmamadla čaikitkho",
+      "category": "Education",
+      "generated_at": "2026-12-16T03:56:51.602708"
+    },
+    {
+      "english": "Write it, then check the spelling.",
+      "georgian": "ჩაწერე და მერე გადაამოწმე მართლწერა.",
+      "transliteration": "Čaĉere da mere gadaamotšme marťltšera",
+      "category": "Education",
+      "generated_at": "2026-12-16T03:56:51.602710"
     }
   ],
-  "last_updated": "2026-12-15T19:49:15.114476"
+  "last_updated": "2026-12-16T03:56:51.602712"
 }
