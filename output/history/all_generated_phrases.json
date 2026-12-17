@@ -20202,7 +20202,28 @@
       "transliteration": "Tu gtk'iva, cota shean'ele",
       "category": "Wisdom",
       "generated_at": "2026-12-17T15:23:02.677814"
+    },
+    {
+      "english": "Thank you, I really appreciate this.",
+      "georgian": "გმადლობ, ძალიან ვაფასებ ამას.",
+      "transliteration": "Gmadlob, dzalian vafaseb amas",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T20:45:50.242092"
+    },
+    {
+      "english": "Thanks, that helps me feel confident.",
+      "georgian": "გმადლობ, ეს მმატებს თავდაჯერებას.",
+      "transliteration": "Gmadlob, es mimatebs tavdajar-ebas",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T20:45:50.242106"
+    },
+    {
+      "english": "I’m grateful for your honest corrections.",
+      "georgian": "მადლობ, მართალი რომ მისწორებ.",
+      "transliteration": "Madloba, martali rom misworeb",
+      "category": "Gratitude",
+      "generated_at": "2026-12-17T20:45:50.242108"
     }
   ],
-  "last_updated": "2026-12-17T15:23:02.677815"
+  "last_updated": "2026-12-17T20:45:50.242110"
 }
