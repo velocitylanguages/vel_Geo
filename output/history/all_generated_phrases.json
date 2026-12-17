@@ -20181,7 +20181,28 @@
       "transliteration": "Es lurji ch’iq’a dzalian kargia.",
       "category": "Colors",
       "generated_at": "2026-12-17T06:31:32.601389"
+    },
+    {
+      "english": "Today, speak only what you mean.",
+      "georgian": "დღეს მხოლოდ იმას თქვი, რასაც მართლა გულისხმობ.",
+      "transliteration": "Dghes mxolod imas t'qvi, rasac martla guls'jmob",
+      "category": "Wisdom",
+      "generated_at": "2026-12-17T15:23:02.677800"
+    },
+    {
+      "english": "Go on, but don’t force it.",
+      "georgian": "წადი, მაგრამ ნუ აიძულებ თავს.",
+      "transliteration": "Ts'adi, magram nu aits'uleb tavs",
+      "category": "Wisdom",
+      "generated_at": "2026-12-17T15:23:02.677812"
+    },
+    {
+      "english": "If it hurts, slow down.",
+      "georgian": "თუ გტკივა, ცოტა შეანელე.",
+      "transliteration": "Tu gtk'iva, cota shean'ele",
+      "category": "Wisdom",
+      "generated_at": "2026-12-17T15:23:02.677814"
     }
   ],
-  "last_updated": "2026-12-17T06:31:32.601391"
+  "last_updated": "2026-12-17T15:23:02.677815"
 }
