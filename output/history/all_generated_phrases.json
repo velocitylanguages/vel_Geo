@@ -20160,7 +20160,28 @@
       "transliteration": "Sadаa salaro, gtxovt?",
       "category": "Travel",
       "generated_at": "2026-12-16T23:15:03.002255"
+    },
+    {
+      "english": "The red lipstick looks amazing on you.",
+      "georgian": "წითელი პომადა ძალიან გიხდება.",
+      "transliteration": "Tsiteli pomada dzalian gikhdeba.",
+      "category": "Colors",
+      "generated_at": "2026-12-17T06:31:32.601369"
+    },
+    {
+      "english": "That green plant looks so healthy.",
+      "georgian": "ის მწვანე მცენარე ძალიან ჯანსაღია.",
+      "transliteration": "Is mgvane ts’armarTe dzalian janSaGia.",
+      "category": "Colors",
+      "generated_at": "2026-12-17T06:31:32.601386"
+    },
+    {
+      "english": "This blue mug is really nice.",
+      "georgian": "ეს ლურჯი ჭიქა ძალიან კარგია.",
+      "transliteration": "Es lurji ch’iq’a dzalian kargia.",
+      "category": "Colors",
+      "generated_at": "2026-12-17T06:31:32.601389"
     }
   ],
-  "last_updated": "2026-12-16T23:15:03.002257"
+  "last_updated": "2026-12-17T06:31:32.601391"
 }
