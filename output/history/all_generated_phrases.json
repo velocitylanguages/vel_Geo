@@ -20265,7 +20265,28 @@
       "transliteration": "Sheni ghimili yvelafers ubetesss khdis",
       "category": "Love",
       "generated_at": "2026-12-18T15:19:25.304023"
+    },
+    {
+      "english": "I’m at my desk now, OK?",
+      "georgian": "ახლა ჩემს მაგიდასთან ვარ, კარგი?",
+      "transliteration": "Akhla chems magidastan var, kargi?",
+      "category": "Work",
+      "generated_at": "2026-12-18T20:47:45.201355"
+    },
+    {
+      "english": "Let’s start working, right now.",
+      "georgian": "მოდით, ახლა ვიმუშაოთ.",
+      "transliteration": "Modit, akhla vimushavet",
+      "category": "Work",
+      "generated_at": "2026-12-18T20:47:45.201372"
+    },
+    {
+      "english": "I’ll check it, then I’ll confirm.",
+      "georgian": "გავამოწმებ, მერე დაგიდასტურებთ.",
+      "transliteration": "Gavamotsmeb, mere dagidasturebt",
+      "category": "Work",
+      "generated_at": "2026-12-18T20:47:45.201373"
     }
   ],
-  "last_updated": "2026-12-18T15:19:25.304025"
+  "last_updated": "2026-12-18T20:47:45.201375"
 }
