@@ -20223,7 +20223,28 @@
       "transliteration": "Madloba, martali rom misworeb",
       "category": "Gratitude",
       "generated_at": "2026-12-17T20:45:50.242108"
+    },
+    {
+      "english": "Can you close the curtains, please?",
+      "georgian": "შეიძლება, ფარდები ჩამოწიო, გთხოვ?",
+      "transliteration": "Sheidzleba, pardebi chamač'io, gtxov?",
+      "category": "Home",
+      "generated_at": "2026-12-18T05:51:57.686094"
+    },
+    {
+      "english": "The lights are on, turn them off.",
+      "georgian": "განათება ჩართულია, გამორთე, გთხოვ.",
+      "transliteration": "Ganat’eba chart’uliа, gamor̊te, gtxov",
+      "category": "Home",
+      "generated_at": "2026-12-18T05:51:57.686106"
+    },
+    {
+      "english": "Let me grab my bag, quick.",
+      "georgian": "მომეცი, ჩანთა ავიღო, სწრაფად.",
+      "transliteration": "Mometsi, chanta avigo, ts'rapad",
+      "category": "Home",
+      "generated_at": "2026-12-18T05:51:57.686108"
     }
   ],
-  "last_updated": "2026-12-17T20:45:50.242110"
+  "last_updated": "2026-12-18T05:51:57.686110"
 }
