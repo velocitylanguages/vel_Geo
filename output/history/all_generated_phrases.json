@@ -20286,7 +20286,28 @@
       "transliteration": "Gavamotsmeb, mere dagidasturebt",
       "category": "Work",
       "generated_at": "2026-12-18T20:47:45.201373"
+    },
+    {
+      "english": "Can you recommend a good local restaurant?",
+      "georgian": "მომეცი, გთხოვ, კარგი ადგილობრივი რესტორნის რეკომენდაცია.",
+      "transliteration": "Momeci, gtxov, kargi adgilobrivi restoranis rekomendatsia",
+      "category": "Travel",
+      "generated_at": "2026-12-19T05:41:29.172953"
+    },
+    {
+      "english": "What’s the safest way to get there?",
+      "georgian": "რომელი გზაა ყველაზე უსაფრთხო ამაზე მისასვლელად?",
+      "transliteration": "Romeli gzaaa yvelaze usafrthxo amasze misasvlelad",
+      "category": "Travel",
+      "generated_at": "2026-12-19T05:41:29.172965"
+    },
+    {
+      "english": "Is it far from here, roughly?",
+      "georgian": "დაახლოებით შორსაა აქედან?",
+      "transliteration": "Daaxloebit shorsaa akedan",
+      "category": "Travel",
+      "generated_at": "2026-12-19T05:41:29.172967"
     }
   ],
-  "last_updated": "2026-12-18T20:47:45.201375"
+  "last_updated": "2026-12-19T05:41:29.172969"
 }
