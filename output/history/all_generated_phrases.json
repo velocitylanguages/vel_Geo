@@ -20328,7 +20328,28 @@
       "transliteration": "Tqvi erTi mkafio rame, me ra amoisu n tke.",
       "category": "Success",
       "generated_at": "2026-12-19T14:37:55.369446"
+    },
+    {
+      "english": "Nice serve, that was strong!",
+      "georgian": "კარგი მოწოდება, ძალიან მაგარი იყო!",
+      "transliteration": "Kargі motsebota, dzalian magari iyo!",
+      "category": "Sports",
+      "generated_at": "2026-12-19T19:57:57.266944"
+    },
+    {
+      "english": "Great save, you kept it out.",
+      "georgian": "კარგი მოგერიება, არ გაუშვი.",
+      "transliteration": "Kargі mogerieba, ar gaushvi!",
+      "category": "Sports",
+      "generated_at": "2026-12-19T19:57:57.266961"
+    },
+    {
+      "english": "Run, don’t stop, keep going!",
+      "georgian": "ირბინე, არ გაჩერდე, გააგრძელე!",
+      "transliteration": "Irbine, ar gacherde, gaagrdzele!",
+      "category": "Sports",
+      "generated_at": "2026-12-19T19:57:57.266963"
     }
   ],
-  "last_updated": "2026-12-19T14:37:55.369448"
+  "last_updated": "2026-12-19T19:57:57.266965"
 }
