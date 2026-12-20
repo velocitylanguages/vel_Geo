@@ -20370,7 +20370,28 @@
       "transliteration": "Gtkhvame, ert’i ts’ut’it chumad iq’avi",
       "category": "Family",
       "generated_at": "2026-12-20T05:35:24.292359"
+    },
+    {
+      "english": "Hi! Ready to learn some Georgian today?",
+      "georgian": "გამარჯობა! მზად ხარ ქართულად სასწავლად?",
+      "transliteration": "Gamardjoba! Mzadaa xar kartulad saswavlad?",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T14:49:39.250501"
+    },
+    {
+      "english": "Hello, how’s your Georgian today going?",
+      "georgian": "გამარჯობა, როგორ მიდის ქართული დღეს?",
+      "transliteration": "Gamardjoba, rogor midis kartuli dges?",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T14:49:39.250519"
+    },
+    {
+      "english": "Great to see you again, hi!",
+      "georgian": "მიხარია ისევ რომ გხედავ, გამარჯობა!",
+      "transliteration": "Mixaria isev rom gxedav, gamardjoba!",
+      "category": "Greetings",
+      "generated_at": "2026-12-20T14:49:39.250520"
     }
   ],
-  "last_updated": "2026-12-20T05:35:24.292361"
+  "last_updated": "2026-12-20T14:49:39.250522"
 }
