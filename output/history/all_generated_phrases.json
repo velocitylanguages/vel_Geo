@@ -20454,7 +20454,28 @@
       "transliteration": "Am kurt'uks tu chavicvam?",
       "category": "Shopping",
       "generated_at": "2026-12-21T18:12:59.900455"
+    },
+    {
+      "english": "That gray paint looks really smooth.",
+      "georgian": "ეს ნაცრისფერი საღებავი ძალიან გლუვია.",
+      "transliteration": "Es nacrisperi sabeebavi dzalian gluvia.",
+      "category": "Colors",
+      "generated_at": "2026-12-21T23:15:35.471024"
+    },
+    {
+      "english": "The ceiling is bright white today.",
+      "georgian": "ჭერი დღეს ძალიან თეთრია.",
+      "transliteration": "Tseri dghes dzalian tetriа.",
+      "category": "Colors",
+      "generated_at": "2026-12-21T23:15:35.471042"
+    },
+    {
+      "english": "I like this soft cream color.",
+      "georgian": "ეს კრემისფერი ფერი ძალიან მომწონს.",
+      "transliteration": "Es kremisfერი fеri dzalian momwon(s).",
+      "category": "Colors",
+      "generated_at": "2026-12-21T23:15:35.471044"
     }
   ],
-  "last_updated": "2026-12-21T18:12:59.900457"
+  "last_updated": "2026-12-21T23:15:35.471046"
 }
