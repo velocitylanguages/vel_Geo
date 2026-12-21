@@ -20412,7 +20412,28 @@
       "transliteration": "şeni ghimili sul maincvliss taxhsirts",
       "category": "Friendship",
       "generated_at": "2026-12-20T20:17:25.836459"
+    },
+    {
+      "english": "It’s cloudy right now, so bring a jacket.",
+      "georgian": "ახლა ღრუბლიანია, ქურთუკი მაინც წაიღე.",
+      "transliteration": "Akhla ghrub liania, kurt uki matsa tsaighie.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T06:12:52.350760"
+    },
+    {
+      "english": "The rain is light, but it’s cold.",
+      "georgian": "სუსხიანი წვიმაა, თხლად მოდის.",
+      "transliteration": "Suskhiani tsvimaa, tkhlad modis.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T06:12:52.350798"
+    },
+    {
+      "english": "Let’s stay in, it’s pouring now.",
+      "georgian": "დავრჩეთ სახლში, ახლა ზედ კერხავს.",
+      "transliteration": "Davrch'et shemshi, akhla zed k'er khavs.",
+      "category": "Weather",
+      "generated_at": "2026-12-21T06:12:52.350802"
     }
   ],
-  "last_updated": "2026-12-20T20:17:25.836461"
+  "last_updated": "2026-12-21T06:12:52.350806"
 }
