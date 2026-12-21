@@ -20433,7 +20433,28 @@
       "transliteration": "Davrch'et shemshi, akhla zed k'er khavs.",
       "category": "Weather",
       "generated_at": "2026-12-21T06:12:52.350802"
+    },
+    {
+      "english": "Hello, do you have strawberries today?",
+      "georgian": "გამარჯობა, დღეს მარწყვი გაქვთ?",
+      "transliteration": "Gamardjoba, dges marwjvi gaqvt?",
+      "category": "Shopping",
+      "generated_at": "2026-12-21T18:12:59.900422"
+    },
+    {
+      "english": "I need a bag, please, thanks.",
+      "georgian": "ჩანთა მჭირდება, გთხოვთ, მადლობა.",
+      "transliteration": "Chant'a mchirdeba, gtxovt, madloba",
+      "category": "Shopping",
+      "generated_at": "2026-12-21T18:12:59.900453"
+    },
+    {
+      "english": "Could I try this jacket on?",
+      "georgian": "ამ ქურთუკს თუ ჩავიცვამ?",
+      "transliteration": "Am kurt'uks tu chavicvam?",
+      "category": "Shopping",
+      "generated_at": "2026-12-21T18:12:59.900455"
     }
   ],
-  "last_updated": "2026-12-21T06:12:52.350806"
+  "last_updated": "2026-12-21T18:12:59.900457"
 }
