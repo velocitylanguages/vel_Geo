@@ -20517,7 +20517,28 @@
       "transliteration": "Nel-něla vistsavlit",
       "category": "Education",
       "generated_at": "2026-12-22T16:09:31.180033"
+    },
+    {
+      "english": "Can you play this song for me?",
+      "georgian": "შეგიძლია ეს სიმღერა დამიკრა?",
+      "transliteration": "Shegidzlia es simgera damikra?",
+      "category": "Music",
+      "generated_at": "2026-12-22T21:40:55.389510"
+    },
+    {
+      "english": "Let’s hear that chorus one more time.",
+      "georgian": "კიდევ ერთხელ მოვისმინოთ ეს რეფრენი.",
+      "transliteration": "Kidev ertkhert movisminit es reperni.",
+      "category": "Music",
+      "generated_at": "2026-12-22T21:40:55.389525"
+    },
+    {
+      "english": "The guitar sounds so clear right now.",
+      "georgian": "ახლა გიტარა ძალიან მკაფიოდ ისმის.",
+      "transliteration": "Akhla gıtara dzalian mkafiōd ismis.",
+      "category": "Music",
+      "generated_at": "2026-12-22T21:40:55.389526"
     }
   ],
-  "last_updated": "2026-12-22T16:09:31.180035"
+  "last_updated": "2026-12-22T21:40:55.389528"
 }
