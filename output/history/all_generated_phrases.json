@@ -20496,7 +20496,28 @@
       "transliteration": "Dghes yvelaferi ufro nazad aa",
       "category": "Happiness",
       "generated_at": "2026-12-22T07:00:13.369939"
+    },
+    {
+      "english": "Let’s talk about your day.",
+      "georgian": "მოდი, დღეზე ვისაუბროთ.",
+      "transliteration": "M'odi, dghesze visaubrot",
+      "category": "Education",
+      "generated_at": "2026-12-22T16:09:31.180013"
+    },
+    {
+      "english": "Tell me what you remember.",
+      "georgian": "მითხარი, რას გახსოვს.",
+      "transliteration": "Miktkhari, ras gakhსოვs",
+      "category": "Education",
+      "generated_at": "2026-12-22T16:09:31.180031"
+    },
+    {
+      "english": "We’ll learn it, little by little.",
+      "georgian": "ნელ-ნელა ვისწავლით.",
+      "transliteration": "Nel-něla vistsavlit",
+      "category": "Education",
+      "generated_at": "2026-12-22T16:09:31.180033"
     }
   ],
-  "last_updated": "2026-12-22T07:00:13.369941"
+  "last_updated": "2026-12-22T16:09:31.180035"
 }
