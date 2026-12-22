@@ -20475,7 +20475,28 @@
       "transliteration": "Es kremisfერი fеri dzalian momwon(s).",
       "category": "Colors",
       "generated_at": "2026-12-21T23:15:35.471044"
+    },
+    {
+      "english": "I’m okay, and I’m smiling inside.",
+      "georgian": "კარგად ვარ, და შიგნითაც ვიღიმი.",
+      "transliteration": "Kargad var, da shiginitats vigimi",
+      "category": "Happiness",
+      "generated_at": "2026-12-22T07:00:13.369922"
+    },
+    {
+      "english": "Thanks, this makes me feel better.",
+      "georgian": "გმადლობ, ეს მართლა მახარებს.",
+      "transliteration": "Gmadlob, es martla makharobs",
+      "category": "Happiness",
+      "generated_at": "2026-12-22T07:00:13.369937"
+    },
+    {
+      "english": "Today feels gentle, like everything fits.",
+      "georgian": "დღეს ყველაფერი უფრო ნაზადაა.",
+      "transliteration": "Dghes yvelaferi ufro nazad aa",
+      "category": "Happiness",
+      "generated_at": "2026-12-22T07:00:13.369939"
     }
   ],
-  "last_updated": "2026-12-21T23:15:35.471046"
+  "last_updated": "2026-12-22T07:00:13.369941"
 }
