@@ -20538,7 +20538,28 @@
       "transliteration": "Akhla gıtara dzalian mkafiōd ismis.",
       "category": "Music",
       "generated_at": "2026-12-22T21:40:55.389526"
+    },
+    {
+      "english": "A dog trots past, tail up.",
+      "georgian": "ძაღლი გულაღმა მიჰყვება, კუდი მაღლა აქვს.",
+      "transliteration": "Dzaghli gularma mihkveba, kudi mhighla aqvs",
+      "category": "Animals",
+      "generated_at": "2026-12-23T06:29:34.872900"
+    },
+    {
+      "english": "A cat blinks slowly, then walks away.",
+      "georgian": "კატა ნელა ახამხამებს, მერე მიდის.",
+      "transliteration": "Kata nela akhamkhamdebs, meore midis",
+      "category": "Animals",
+      "generated_at": "2026-12-23T06:29:34.872917"
+    },
+    {
+      "english": "The cow chews calmly in the shade.",
+      "georgian": "ძროხა მშვიდად ღეჭავს, ჩრდილში.",
+      "transliteration": "Dzroakha mshvidad ghezavs, chrdilshi",
+      "category": "Animals",
+      "generated_at": "2026-12-23T06:29:34.872919"
     }
   ],
-  "last_updated": "2026-12-22T21:40:55.389528"
+  "last_updated": "2026-12-23T06:29:34.872920"
 }
