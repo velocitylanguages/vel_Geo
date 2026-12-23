@@ -20580,7 +20580,28 @@
       "transliteration": "Gadaiare da ramdenime wuti iare",
       "category": "Directions",
       "generated_at": "2026-12-23T16:03:06.751204"
+    },
+    {
+      "english": "I have one small favor, please.",
+      "georgian": "ერთი პატარა თხოვნა მაქვს, გთხოვ.",
+      "transliteration": "Erti patara tzkhovna makvs, gtxov",
+      "category": "Numbers",
+      "generated_at": "2026-12-23T21:31:16.162457"
+    },
+    {
+      "english": "Wait a moment, just for two minutes.",
+      "georgian": "მომიცადე ცოტა, ორი წუთით.",
+      "transliteration": "Momitsade kchota, ori ts'ut'it",
+      "category": "Numbers",
+      "generated_at": "2026-12-23T21:31:16.162473"
+    },
+    {
+      "english": "Let’s do three things, then we’re done.",
+      "georgian": "მოდით, სამი საქმე გავაკეთოთ, მერე დასრულდა.",
+      "transliteration": "Modit, sami sakme gavaketot, mere dasrulda",
+      "category": "Numbers",
+      "generated_at": "2026-12-23T21:31:16.162475"
     }
   ],
-  "last_updated": "2026-12-23T16:03:06.751207"
+  "last_updated": "2026-12-23T21:31:16.162478"
 }
