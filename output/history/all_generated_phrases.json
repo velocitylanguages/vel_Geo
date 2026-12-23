@@ -20559,7 +20559,28 @@
       "transliteration": "Dzroakha mshvidad ghezavs, chrdilshi",
       "category": "Animals",
       "generated_at": "2026-12-23T06:29:34.872919"
+    },
+    {
+      "english": "Go straight, until the lights change.",
+      "georgian": "წადი პირდაპირ, სანამ შუქი არ შეიცვლება.",
+      "transliteration": "Wadii pirdapir, sanam shuki ar icvleba",
+      "category": "Directions",
+      "generated_at": "2026-12-23T16:03:06.751186"
+    },
+    {
+      "english": "Turn left at the big pharmacy.",
+      "georgian": "მარცხნივ მოუხვიე დიდ აფთიაქთან.",
+      "transliteration": "Marcxniv mouhuvei did aptekasTan",
+      "category": "Directions",
+      "generated_at": "2026-12-23T16:03:06.751203"
+    },
+    {
+      "english": "Cross, and walk a few minutes.",
+      "georgian": "გადაიარე და რამდენიმე წუთი იარე.",
+      "transliteration": "Gadaiare da ramdenime wuti iare",
+      "category": "Directions",
+      "generated_at": "2026-12-23T16:03:06.751204"
     }
   ],
-  "last_updated": "2026-12-23T06:29:34.872920"
+  "last_updated": "2026-12-23T16:03:06.751207"
 }
