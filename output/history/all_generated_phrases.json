@@ -20622,7 +20622,28 @@
       "transliteration": "Vcdilob, motmineba mqondes, martla",
       "category": "Emotions",
       "generated_at": "2026-12-24T06:40:00.333593"
+    },
+    {
+      "english": "I love this cheese, it’s perfect.",
+      "georgian": "ძალიან მიყვარს ეს ყველი, ზუსტად ასეთია.",
+      "transliteration": "Dzalian miyvars es kveli, zustad asethia.",
+      "category": "Food",
+      "generated_at": "2026-12-24T15:55:53.172196"
+    },
+    {
+      "english": "Could I get some bread, please?",
+      "georgian": "შემიძლია პური, გთხოვთ?",
+      "transliteration": "Sheidzlia puri, gtxovt?",
+      "category": "Food",
+      "generated_at": "2026-12-24T15:55:53.172213"
+    },
+    {
+      "english": "Is this salad fresh today?",
+      "georgian": "ეს სალათი დღეს ახალია?",
+      "transliteration": "Es salati dges axalia?",
+      "category": "Food",
+      "generated_at": "2026-12-24T15:55:53.172214"
     }
   ],
-  "last_updated": "2026-12-24T06:40:00.333595"
+  "last_updated": "2026-12-24T15:55:53.172215"
 }
