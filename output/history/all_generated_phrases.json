@@ -20643,7 +20643,28 @@
       "transliteration": "Es salati dges axalia?",
       "category": "Food",
       "generated_at": "2026-12-24T15:55:53.172214"
+    },
+    {
+      "english": "The wind is gentle today, honestly.",
+      "georgian": "დღეს ქარი ნაზად უბერავს, მართლა.",
+      "transliteration": "Dghes qari nazad uberebs, mart'la",
+      "category": "Nature",
+      "generated_at": "2026-12-24T21:28:28.591270"
+    },
+    {
+      "english": "The trees look calm in the breeze.",
+      "georgian": "ხეები მშვიდად გამოიყურება, ქარში.",
+      "transliteration": "Xeebi mshvidad gamoikureba, qarshi",
+      "category": "Nature",
+      "generated_at": "2026-12-24T21:28:28.591285"
+    },
+    {
+      "english": "I smell rain, and I smile.",
+      "georgian": "წვიმის სუნი ვიგრძენი და გამეღიმა.",
+      "transliteration": "Tsvimis suni vigrdze da gamegima",
+      "category": "Nature",
+      "generated_at": "2026-12-24T21:28:28.591287"
     }
   ],
-  "last_updated": "2026-12-24T15:55:53.172215"
+  "last_updated": "2026-12-24T21:28:28.591288"
 }
