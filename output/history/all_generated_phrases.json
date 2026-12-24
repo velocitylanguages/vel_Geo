@@ -20601,7 +20601,28 @@
       "transliteration": "Modit, sami sakme gavaketot, mere dasrulda",
       "category": "Numbers",
       "generated_at": "2026-12-23T21:31:16.162475"
+    },
+    {
+      "english": "I’m lonely, and it feels heavy.",
+      "georgian": "მარტოობა მჭირს და მძიმედ მიგრძნობს.",
+      "transliteration": "Martooba mchirs da mdzimd migznoobs",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T06:40:00.333577"
+    },
+    {
+      "english": "I feel hopeful, like tomorrow’s brighter.",
+      "georgian": "იმედი მაქვს, ხვალ უფრო ნათელია.",
+      "transliteration": "Imedi makvs, khval upro natelia",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T06:40:00.333591"
+    },
+    {
+      "english": "I’m trying to be patient, really.",
+      "georgian": "ვცდილობ, მოთმინება მქონდეს, მართლა.",
+      "transliteration": "Vcdilob, motmineba mqondes, martla",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T06:40:00.333593"
     }
   ],
-  "last_updated": "2026-12-23T21:31:16.162478"
+  "last_updated": "2026-12-24T06:40:00.333595"
 }
