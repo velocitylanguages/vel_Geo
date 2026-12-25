@@ -20685,7 +20685,28 @@
       "transliteration": "Saxlidan rodis unda gavidet?",
       "category": "Time",
       "generated_at": "2026-12-25T06:54:27.385422"
+    },
+    {
+      "english": "Take a slow breath, and notice.",
+      "georgian": "ნელი სუნთქვა გაიღე და შეამჩნიე.",
+      "transliteration": "Neli suntsva gaighe da sheamchnie",
+      "category": "Health",
+      "generated_at": "2026-12-25T15:58:37.054963"
+    },
+    {
+      "english": "Breathe in, then relax your jaw.",
+      "georgian": "ჩაისუნთქე, მერე ყბა მოადუნე.",
+      "transliteration": "Chaisunitshe, mere yba moatune",
+      "category": "Health",
+      "generated_at": "2026-12-25T15:58:37.054977"
+    },
+    {
+      "english": "Exhale slowly, and let go.",
+      "georgian": "ამოისუნთქე ნელა და გაუშვი.",
+      "transliteration": "Amoisunitshe nела da gаushvi",
+      "category": "Health",
+      "generated_at": "2026-12-25T15:58:37.054979"
     }
   ],
-  "last_updated": "2026-12-25T06:54:27.385424"
+  "last_updated": "2026-12-25T15:58:37.054981"
 }
