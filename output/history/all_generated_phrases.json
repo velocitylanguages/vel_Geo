@@ -20664,7 +20664,28 @@
       "transliteration": "Tsvimis suni vigrdze da gamegima",
       "category": "Nature",
       "generated_at": "2026-12-24T21:28:28.591287"
+    },
+    {
+      "english": "Excuse me, what time is it?",
+      "georgian": "გამარჯობა, საათი რამდენია?",
+      "transliteration": "Gamottsa, saati kidev romelia?",
+      "category": "Time",
+      "generated_at": "2026-12-25T06:54:27.385401"
+    },
+    {
+      "english": "Could you tell me the time, please?",
+      "georgian": "შეიძლება, დრო მითხრა, გთხოვ?",
+      "transliteration": "Sheidzleba, dro mitxra, gtxov?",
+      "category": "Time",
+      "generated_at": "2026-12-25T06:54:27.385420"
+    },
+    {
+      "english": "What time do we need to leave?",
+      "georgian": "სახლიდან როდის უნდა გავიდეთ?",
+      "transliteration": "Saxlidan rodis unda gavidet?",
+      "category": "Time",
+      "generated_at": "2026-12-25T06:54:27.385422"
     }
   ],
-  "last_updated": "2026-12-24T21:28:28.591288"
+  "last_updated": "2026-12-25T06:54:27.385424"
 }
