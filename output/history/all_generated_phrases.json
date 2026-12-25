@@ -20706,7 +20706,28 @@
       "transliteration": "Amoisunitshe nела da gаushvi",
       "category": "Health",
       "generated_at": "2026-12-25T15:58:37.054979"
+    },
+    {
+      "english": "This color feels fresh and airy.",
+      "georgian": "ეს ფერი ისეთი სუფთა და ჰაეროვანია.",
+      "transliteration": "Es peri ise suts'a da haerovnia",
+      "category": "Colors",
+      "generated_at": "2026-12-25T21:32:46.614608"
+    },
+    {
+      "english": "That light gray looks really classy.",
+      "georgian": "ეს ღია ნაცრისფერი ძალიან ელეგანტურად ჩანს.",
+      "transliteration": "Es ghia nacrisperi dzalian elegantedad chans",
+      "category": "Colors",
+      "generated_at": "2026-12-25T21:32:46.614630"
+    },
+    {
+      "english": "Wow, this deep brown looks rich.",
+      "georgian": "ვაი, ეს ღრმა ყავისფერი ძალიან მდიდარია.",
+      "transliteration": "Vai, es gḣrma qavisperi dzalian mdidaria",
+      "category": "Colors",
+      "generated_at": "2026-12-25T21:32:46.614631"
     }
   ],
-  "last_updated": "2026-12-25T15:58:37.054981"
+  "last_updated": "2026-12-25T21:32:46.614633"
 }
