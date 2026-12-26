@@ -20748,7 +20748,28 @@
       "transliteration": "Kargad ibrdzi, martla cdilob.",
       "category": "Sports",
       "generated_at": "2026-12-26T06:33:56.772391"
+    },
+    {
+      "english": "Walk to the next corner, please.",
+      "georgian": "მოდი, შემდეგ კუთხემდე გაიარე, გთხოვ.",
+      "transliteration": "Modi, shemtxved k’utxemde gaiarе, gtvhaj.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T15:16:26.047795"
+    },
+    {
+      "english": "Keep walking straight, then turn.",
+      "georgian": "გაგრძელე პირდაპირ სიარული, მერე მოუხვიე.",
+      "transliteration": "Gagrdzele pirdapir siaruli, merе moukhvie.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T15:16:26.047807"
+    },
+    {
+      "english": "Go forward, past the fountain.",
+      "georgian": "წინ წადი, შადრევანს გადაუარე.",
+      "transliteration": "Tsin tsadi, shadrivans gadauaire.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T15:16:26.047809"
     }
   ],
-  "last_updated": "2026-12-26T06:33:56.772393"
+  "last_updated": "2026-12-26T15:16:26.047811"
 }
