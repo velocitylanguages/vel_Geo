@@ -20769,7 +20769,28 @@
       "transliteration": "Tsin tsadi, shadrivans gadauaire.",
       "category": "Directions",
       "generated_at": "2026-12-26T15:16:26.047809"
+    },
+    {
+      "english": "Hi! Ready to speak some Georgian today?",
+      "georgian": "გამარჯობა! დღეს გინდა ქართულად ვილაპარაკოთ?",
+      "transliteration": "Gamardjoba! Dghes ginda kartulad vilaparak'ot?",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T20:22:58.902076"
+    },
+    {
+      "english": "Hey, welcome! Let’s get started, okay?",
+      "georgian": "ჰეი, მოგესალმები! დავიწყოთ, ხო?",
+      "transliteration": "Hei, mogesalmebi! Davitsk'ot, kho?",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T20:22:58.902089"
+    },
+    {
+      "english": "Hello! Want to learn one quick phrase?",
+      "georgian": "გამარჯობა! გინდა ერთი მოკლე ფრაზა ვისწავლოთ?",
+      "transliteration": "Gamardjoba! Ginda ert'i mok'le prakza viswavlot?",
+      "category": "Greetings",
+      "generated_at": "2026-12-26T20:22:58.902091"
     }
   ],
-  "last_updated": "2026-12-26T15:16:26.047811"
+  "last_updated": "2026-12-26T20:22:58.902094"
 }
