@@ -20790,7 +20790,28 @@
       "transliteration": "Gamardjoba! Ginda ert'i mok'le prakza viswavlot?",
       "category": "Greetings",
       "generated_at": "2026-12-26T20:22:58.902091"
+    },
+    {
+      "english": "I’ll get started on this now.",
+      "georgian": "ახლა დავიწყებ ამაზე მუშაობას.",
+      "transliteration": "Akhla davitsqeb amaze mushaobas",
+      "category": "Work",
+      "generated_at": "2026-12-27T06:26:03.092763"
+    },
+    {
+      "english": "Let me look into it, please.",
+      "georgian": "მომხედე, გთხოვ, და შევხედავ.",
+      "transliteration": "Momikhede, gtxov, da shevkhedav",
+      "category": "Work",
+      "generated_at": "2026-12-27T06:26:03.092777"
+    },
+    {
+      "english": "Give me a minute to check.",
+      "georgian": "ერთი წუთი მომეცი, შევამოწმებ.",
+      "transliteration": "Erti tsut'i mogetsi, shevamotsmeb",
+      "category": "Work",
+      "generated_at": "2026-12-27T06:26:03.092780"
     }
   ],
-  "last_updated": "2026-12-26T20:22:58.902094"
+  "last_updated": "2026-12-27T06:26:03.092783"
 }
