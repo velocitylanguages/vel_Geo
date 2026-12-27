@@ -20832,7 +20832,28 @@
       "transliteration": "Kata uk’urebs mots'rav pardas.",
       "category": "Animals",
       "generated_at": "2026-12-27T15:39:01.329802"
+    },
+    {
+      "english": "You’re improving, even if it’s slow.",
+      "georgian": "უმჯობესდები, თუნდაც ნელა.",
+      "transliteration": "Umjobesdeb i, thundac nela",
+      "category": "Success",
+      "generated_at": "2026-12-27T20:58:35.006103"
+    },
+    {
+      "english": "Keep going, you’ll remember more.",
+      "georgian": "განაგრძე, მეტს დაიმახსოვრებ.",
+      "transliteration": "Ganagrdze, mets daimaxsove r eb",
+      "category": "Success",
+      "generated_at": "2026-12-27T20:58:35.006116"
+    },
+    {
+      "english": "Breathe, then try that sentence.",
+      "georgian": "ჩაისუნთქე, მერე სცადე წინადადება.",
+      "transliteration": "Chaisunqte, mere scade tsinadadeba",
+      "category": "Success",
+      "generated_at": "2026-12-27T20:58:35.006117"
     }
   ],
-  "last_updated": "2026-12-27T15:39:01.329804"
+  "last_updated": "2026-12-27T20:58:35.006119"
 }
