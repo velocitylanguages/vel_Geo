@@ -20811,7 +20811,28 @@
       "transliteration": "Erti tsut'i mogetsi, shevamotsmeb",
       "category": "Work",
       "generated_at": "2026-12-27T06:26:03.092780"
+    },
+    {
+      "english": "The horse stomps, then settles down.",
+      "georgian": "ცხენი კოკობს, მერე წყნარდება.",
+      "transliteration": "Tskhleni kokobs, mer'e ts’k'nardeba.",
+      "category": "Animals",
+      "generated_at": "2026-12-27T15:39:01.329783"
+    },
+    {
+      "english": "The dog barks once, then listens.",
+      "georgian": "ძაღლი ერთხელ ყეფს, მერე უსმენს.",
+      "transliteration": "Dzaghli erthxel yefs, mer'e usmens.",
+      "category": "Animals",
+      "generated_at": "2026-12-27T15:39:01.329799"
+    },
+    {
+      "english": "The cat watches the moving curtain.",
+      "georgian": "კატა უყურებს მოძრავ ფარდას.",
+      "transliteration": "Kata uk’urebs mots'rav pardas.",
+      "category": "Animals",
+      "generated_at": "2026-12-27T15:39:01.329802"
     }
   ],
-  "last_updated": "2026-12-27T06:26:03.092783"
+  "last_updated": "2026-12-27T15:39:01.329804"
 }
