@@ -20853,7 +20853,28 @@
       "transliteration": "Chaisunqte, mere scade tsinadadeba",
       "category": "Success",
       "generated_at": "2026-12-27T20:58:35.006117"
+    },
+    {
+      "english": "I’ll take one coffee, please.",
+      "georgian": "მე ერთ ყავას ავიღებ, გთხოვ.",
+      "transliteration": "Me ert qavas avigeb, gvthov",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T07:20:04.253916"
+    },
+    {
+      "english": "Can I have two waters, please?",
+      "georgian": "ორი წყალი მომეცით, გთხოვთ.",
+      "transliteration": "Ori tsqali mometsit, gthovt",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T07:20:04.253931"
+    },
+    {
+      "english": "Please give me three apples.",
+      "georgian": "სამი ვაშლი მომეცი, გთხოვ.",
+      "transliteration": "Sami vashli mometsI, gvthov",
+      "category": "Numbers",
+      "generated_at": "2026-12-28T07:20:04.253933"
     }
   ],
-  "last_updated": "2026-12-27T20:58:35.006119"
+  "last_updated": "2026-12-28T07:20:04.253936"
 }
