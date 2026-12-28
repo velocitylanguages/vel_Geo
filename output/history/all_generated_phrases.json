@@ -20874,7 +20874,28 @@
       "transliteration": "Sami vashli mometsI, gvthov",
       "category": "Numbers",
       "generated_at": "2026-12-28T07:20:04.253933"
+    },
+    {
+      "english": "Can you lock the front door?",
+      "georgian": "შეგიძლია, წინა კარი ჩაკეტო?",
+      "transliteration": "Shegidzlia, tsina kari chaketo?",
+      "category": "Home",
+      "generated_at": "2026-12-28T19:26:46.906620"
+    },
+    {
+      "english": "Make yourself comfortable, please.",
+      "georgian": "გთხოვ, ისე მოიწყე, როგორც გინდა.",
+      "transliteration": "Gvthov, ise moidza, rogorc ginda",
+      "category": "Home",
+      "generated_at": "2026-12-28T19:26:46.906635"
+    },
+    {
+      "english": "I’m going to make tea now.",
+      "georgian": "ახლა ჩაი მოვამზადებ.",
+      "transliteration": "Akhla chai movamzadheb",
+      "category": "Home",
+      "generated_at": "2026-12-28T19:26:46.906637"
     }
   ],
-  "last_updated": "2026-12-28T07:20:04.253936"
+  "last_updated": "2026-12-28T19:26:46.906639"
 }
