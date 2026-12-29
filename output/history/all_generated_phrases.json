@@ -20958,7 +20958,28 @@
       "transliteration": "Sheni ghimili mthel dges mixaria",
       "category": "Love",
       "generated_at": "2026-12-29T16:47:30.582421"
+    },
+    {
+      "english": "Mom, can you help me with this?",
+      "georgian": "დედა, შეგიძლია ამაში დამეხმარო?",
+      "transliteration": "Deda, shsegidzlia amashi damekhmaro?",
+      "category": "Family",
+      "generated_at": "2026-12-29T22:23:17.457114"
+    },
+    {
+      "english": "Dad, can we watch something together?",
+      "georgian": "მამა, ერთად შეგვიძლია რამე ვუყუროთ?",
+      "transliteration": "Mama, ertad shegidzliat rame uyaroto?",
+      "category": "Family",
+      "generated_at": "2026-12-29T22:23:17.457125"
+    },
+    {
+      "english": "Grandpa, tell me your favorite story.",
+      "georgian": "ბაბუ, მიყვები შენს საყვარელ ისტორიას?",
+      "transliteration": "Baboo, miqvebi shens saqvarel istorias?",
+      "category": "Family",
+      "generated_at": "2026-12-29T22:23:17.457127"
     }
   ],
-  "last_updated": "2026-12-29T16:47:30.582424"
+  "last_updated": "2026-12-29T22:23:17.457130"
 }
