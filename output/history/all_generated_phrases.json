@@ -20916,7 +20916,28 @@
       "transliteration": "Dghes kargi ganwyoba makhla",
       "category": "Happiness",
       "generated_at": "2026-12-29T00:48:02.735191"
+    },
+    {
+      "english": "It’s drizzling a bit, don’t worry.",
+      "georgian": "ცოტა წვრილად წვიმს, არ ინერვიულო.",
+      "transliteration": "Tsota tsvrilad tsvims, ar inerviulo.",
+      "category": "Weather",
+      "generated_at": "2026-12-29T07:38:37.199594"
+    },
+    {
+      "english": "The rain’s calming down now, finally.",
+      "georgian": "წვიმა ახლა დაწყნარდა, ბოლოს და ბოლოს.",
+      "transliteration": "Tsvima akhla datsnyarda, bolos da bolos.",
+      "category": "Weather",
+      "generated_at": "2026-12-29T07:38:37.199611"
+    },
+    {
+      "english": "That storm looks close, take care.",
+      "georgian": "ეს ქარიშხალი ახლოა, ფრთხილად იყავი.",
+      "transliteration": "Es qarishkhali akhloa, pkhartqilad iqavi.",
+      "category": "Weather",
+      "generated_at": "2026-12-29T07:38:37.199612"
     }
   ],
-  "last_updated": "2026-12-29T00:48:02.735193"
+  "last_updated": "2026-12-29T07:38:37.199614"
 }
