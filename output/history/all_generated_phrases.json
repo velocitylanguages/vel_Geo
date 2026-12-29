@@ -20937,7 +20937,28 @@
       "transliteration": "Es qarishkhali akhloa, pkhartqilad iqavi.",
       "category": "Weather",
       "generated_at": "2026-12-29T07:38:37.199612"
+    },
+    {
+      "english": "I love you, more than you know.",
+      "georgian": "მიყვარხარ, ისე როგორც შენ გგონია.",
+      "transliteration": "Miyvarxar, ise rogorc sen gegonia",
+      "category": "Love",
+      "generated_at": "2026-12-29T16:47:30.582407"
+    },
+    {
+      "english": "Let’s stay close, don’t go yet.",
+      "georgian": "ახლოს დარჩი, ჯერ არ წავიდეთ.",
+      "transliteration": "Aklos darchi, jer ar wavidet",
+      "category": "Love",
+      "generated_at": "2026-12-29T16:47:30.582419"
+    },
+    {
+      "english": "Your smile makes my whole day.",
+      "georgian": "შენი ღიმილი მთელ დღეს მიხარია.",
+      "transliteration": "Sheni ghimili mthel dges mixaria",
+      "category": "Love",
+      "generated_at": "2026-12-29T16:47:30.582421"
     }
   ],
-  "last_updated": "2026-12-29T07:38:37.199614"
+  "last_updated": "2026-12-29T16:47:30.582424"
 }
