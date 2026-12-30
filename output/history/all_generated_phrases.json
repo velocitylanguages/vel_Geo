@@ -21021,7 +21021,28 @@
       "transliteration": "Sichumem shegiskhos, rom uke moismeno",
       "category": "Wisdom",
       "generated_at": "2026-12-30T16:30:49.709802"
+    },
+    {
+      "english": "Where are the groceries today?",
+      "georgian": "სად არის დღეს სურსათის ნაწილი?",
+      "transliteration": "Sad aris dges sursat'is nawili?",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T22:25:43.968501"
+    },
+    {
+      "english": "I’d like to buy this, please.",
+      "georgian": "მინდა ვიყიდო ეს, გთხოვთ.",
+      "transliteration": "Minda viyido es, gt-hovt.",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T22:25:43.968514"
+    },
+    {
+      "english": "Is this price for one item?",
+      "georgian": "ეს ფასი ერთ ცალზეა?",
+      "transliteration": "Es fasi ert tsalzeaa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T22:25:43.968516"
     }
   ],
-  "last_updated": "2026-12-30T16:30:49.709803"
+  "last_updated": "2026-12-30T22:25:43.968518"
 }
