@@ -20979,7 +20979,28 @@
       "transliteration": "Baboo, miqvebi shens saqvarel istorias?",
       "category": "Family",
       "generated_at": "2026-12-29T22:23:17.457127"
+    },
+    {
+      "english": "Great, open your notebook and write.",
+      "georgian": "კარგი, გახსენი რვეული და ჩაიწერე.",
+      "transliteration": "Kargi, gakhseni rveuli da chaičere.",
+      "category": "Education",
+      "generated_at": "2026-12-30T07:09:37.103873"
+    },
+    {
+      "english": "Please say it more slowly, okay?",
+      "georgian": "გთხოვ, უფრო ნელა თქვი, ხო?",
+      "transliteration": "Gthov, ufro nela tqvi, kho?",
+      "category": "Education",
+      "generated_at": "2026-12-30T07:09:37.103885"
+    },
+    {
+      "english": "Now try again, but with confidence.",
+      "georgian": "ახლა ისევ სცადე, მაგრამ თავდაჯერებულად.",
+      "transliteration": "Akhla isev scade, magram tavdajerebulad.",
+      "category": "Education",
+      "generated_at": "2026-12-30T07:09:37.103889"
     }
   ],
-  "last_updated": "2026-12-29T22:23:17.457130"
+  "last_updated": "2026-12-30T07:09:37.103891"
 }
