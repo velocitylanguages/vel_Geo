@@ -21042,7 +21042,28 @@
       "transliteration": "Es fasi ert tsalzeaa?",
       "category": "Shopping",
       "generated_at": "2026-12-30T22:25:43.968516"
+    },
+    {
+      "english": "You’re my friend, and I’m grateful.",
+      "georgian": "შენ ჩემი მეგობარი ხარ, მადლობელი ვარ.",
+      "transliteration": "Shеn mi megobari khar, madlobeli var.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T07:12:54.418439"
+    },
+    {
+      "english": "I’m lucky I can count on you.",
+      "georgian": "იღბლიანი ვარ, რომ შენზე შემიძლია დათვლა.",
+      "transliteration": "Igbliani var, rom shеnze shemidzlia datvla.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T07:12:54.418458"
+    },
+    {
+      "english": "Whenever you text, I feel better.",
+      "georgian": "როცა მესიჯს მომწერ, მაშინვე მემატება ძალა.",
+      "transliteration": "Roca mesijs momtver, maSinve memateba dzala.",
+      "category": "Friendship",
+      "generated_at": "2026-12-31T07:12:54.418461"
     }
   ],
-  "last_updated": "2026-12-30T22:25:43.968518"
+  "last_updated": "2026-12-31T07:12:54.418463"
 }
