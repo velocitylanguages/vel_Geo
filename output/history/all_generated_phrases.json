@@ -21063,7 +21063,28 @@
       "transliteration": "Roca mesijs momtver, maSinve memateba dzala.",
       "category": "Friendship",
       "generated_at": "2026-12-31T07:12:54.418461"
+    },
+    {
+      "english": "I’d like to buy a SIM card.",
+      "georgian": "მინდა სიმ-ბარათის ყიდვა.",
+      "transliteration": "Minda sim-barat’is yidva",
+      "category": "Travel",
+      "generated_at": "2026-12-31T16:44:51.812576"
+    },
+    {
+      "english": "Is it walking distance from here?",
+      "georgian": "აქედან ფეხით შორსაა?",
+      "transliteration": "Ak’dan p’ek’it shorsaa",
+      "category": "Travel",
+      "generated_at": "2026-12-31T16:44:51.812589"
+    },
+    {
+      "english": "Which way is the old town?",
+      "georgian": "სად არის ძველი ქალაქი?",
+      "transliteration": "Sad aris dzveli kalaki",
+      "category": "Travel",
+      "generated_at": "2026-12-31T16:44:51.812591"
     }
   ],
-  "last_updated": "2026-12-31T07:12:54.418463"
+  "last_updated": "2026-12-31T16:44:51.812592"
 }
