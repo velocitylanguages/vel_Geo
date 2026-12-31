@@ -21084,7 +21084,28 @@
       "transliteration": "Sad aris dzveli kalaki",
       "category": "Travel",
       "generated_at": "2026-12-31T16:44:51.812591"
+    },
+    {
+      "english": "Could you start this track over?",
+      "georgian": "შეგიძლია, ეს ტრეკი თავიდან ჩართო?",
+      "transliteration": "Shegidzlia, es treki takavidan chart’o?",
+      "category": "Music",
+      "generated_at": "2026-12-31T22:09:02.490105"
+    },
+    {
+      "english": "Please play it a bit louder.",
+      "georgian": "ცოტა უფრო ხმამაღლა ჩართე, გთხოვ.",
+      "transliteration": "Cota ufro khmamaghla chart’e, gtxov",
+      "category": "Music",
+      "generated_at": "2026-12-31T22:09:02.490119"
+    },
+    {
+      "english": "Play something upbeat for the drive.",
+      "georgian": "საჭმელში გასართობად, რაღაც უფრო მხიარული ჩართე.",
+      "transliteration": "Satsmielshi gasartobad, raRac ufro mkhiaruli chart’e",
+      "category": "Music",
+      "generated_at": "2026-12-31T22:09:02.490121"
     }
   ],
-  "last_updated": "2026-12-31T16:44:51.812592"
+  "last_updated": "2026-12-31T22:09:02.490122"
 }
