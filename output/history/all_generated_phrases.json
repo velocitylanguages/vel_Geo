@@ -21126,7 +21126,28 @@
       "transliteration": "Madloba, rom ufro martivad mixsnit",
       "category": "Gratitude",
       "generated_at": "2027-01-01T07:33:46.379787"
+    },
+    {
+      "english": "What time does the movie start?",
+      "georgian": "საღამოს რამდენზე იწყება ფილმი?",
+      "transliteration": "Saghamos kvelasze itskeba filmi?",
+      "category": "Time",
+      "generated_at": "2027-01-01T16:55:55.293937"
+    },
+    {
+      "english": "At what time do we get there?",
+      "georgian": "რამდენზე მივალთ, დაახლოებით?",
+      "transliteration": "Ramdenze mivalT, aproqsimad?",
+      "category": "Time",
+      "generated_at": "2027-01-01T16:55:55.293954"
+    },
+    {
+      "english": "Let’s meet after lunch, okay?",
+      "georgian": "ლანჩის მერე შევხვდეთ, კარგი?",
+      "transliteration": "Lanchis mer shevgxvet, kargi?",
+      "category": "Time",
+      "generated_at": "2027-01-01T16:55:55.293956"
     }
   ],
-  "last_updated": "2027-01-01T07:33:46.379788"
+  "last_updated": "2027-01-01T16:55:55.293958"
 }
