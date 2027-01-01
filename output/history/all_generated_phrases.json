@@ -21105,7 +21105,28 @@
       "transliteration": "Satsmielshi gasartobad, raRac ufro mkhiaruli chart’e",
       "category": "Music",
       "generated_at": "2026-12-31T22:09:02.490121"
+    },
+    {
+      "english": "I’m grateful for your help today.",
+      "georgian": "მადლობელი ვარ, რომ დღეს დამეხმარეთ.",
+      "transliteration": "Madlobeli var, rom dghes damekhmar(et)",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:33:46.379773"
+    },
+    {
+      "english": "Thank you for your gentle guidance.",
+      "georgian": "გმადლობთ, რომ ძალიან ფრთხილად მეხმარებით.",
+      "transliteration": "Gmadlobt, rom dzalian fqchილად mekhmar(et)",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:33:46.379785"
+    },
+    {
+      "english": "Thanks for making it simpler.",
+      "georgian": "მადლობა, რომ უფრო მარტივად მიხსნით.",
+      "transliteration": "Madloba, rom ufro martivad mixsnit",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:33:46.379787"
     }
   ],
-  "last_updated": "2026-12-31T22:09:02.490122"
+  "last_updated": "2027-01-01T07:33:46.379788"
 }
