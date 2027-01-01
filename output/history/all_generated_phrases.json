@@ -21147,7 +21147,28 @@
       "transliteration": "Lanchis mer shevgxvet, kargi?",
       "category": "Time",
       "generated_at": "2027-01-01T16:55:55.293956"
+    },
+    {
+      "english": "Dinner’s ready, everyone, come to the table.",
+      "georgian": "ვახშამი მზადაა, ყველა მოდით მაგიდასთან.",
+      "transliteration": "Vakhshami mzadaa, yvela modit magidastan",
+      "category": "Family",
+      "generated_at": "2027-01-01T22:26:33.016243"
+    },
+    {
+      "english": "Mom, can I have a snack, please?",
+      "georgian": "დედა, შეიძლება საჭმელი, გთხოვ, პატარა?",
+      "transliteration": "Daeda, sheidzleba sachmeli, gvthov, patara",
+      "category": "Family",
+      "generated_at": "2027-01-01T22:26:33.016261"
+    },
+    {
+      "english": "Dad, I finished my homework already.",
+      "georgian": "მამა, საშინაო დავალება უკვე გავაკეთე.",
+      "transliteration": "Mama, sashinao davaleba ukve gavaket'e",
+      "category": "Family",
+      "generated_at": "2027-01-01T22:26:33.016262"
     }
   ],
-  "last_updated": "2027-01-01T16:55:55.293958"
+  "last_updated": "2027-01-01T22:26:33.016264"
 }
