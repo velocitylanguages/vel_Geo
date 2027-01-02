@@ -21168,7 +21168,28 @@
       "transliteration": "Mama, sashinao davaleba ukve gavaket'e",
       "category": "Family",
       "generated_at": "2027-01-01T22:26:33.016262"
+    },
+    {
+      "english": "I’m so happy it’s you.",
+      "georgian": "ძალიან მიხარია, რომ შენ ხარ.",
+      "transliteration": "Dzalian mixaria, rom Shen xar.",
+      "category": "Love",
+      "generated_at": "2027-01-02T07:00:15.848609"
+    },
+    {
+      "english": "My heart skips when I see you.",
+      "georgian": "გულს თითქოს მექაჩება, რომ გხედავ.",
+      "transliteration": "Guls titqos meqacheba, rom ghexedav.",
+      "category": "Love",
+      "generated_at": "2027-01-02T07:00:15.848625"
+    },
+    {
+      "english": "I miss you, more than usual.",
+      "georgian": "მომენატრე, ჩვეულებრივზე მეტად.",
+      "transliteration": "Momenatre, chveulebrivze umetad.",
+      "category": "Love",
+      "generated_at": "2027-01-02T07:00:15.848626"
     }
   ],
-  "last_updated": "2027-01-01T22:26:33.016264"
+  "last_updated": "2027-01-02T07:00:15.848628"
 }
