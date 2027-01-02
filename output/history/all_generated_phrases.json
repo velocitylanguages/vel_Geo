@@ -21189,7 +21189,28 @@
       "transliteration": "Momenatre, chveulebrivze umetad.",
       "category": "Love",
       "generated_at": "2027-01-02T07:00:15.848626"
+    },
+    {
+      "english": "That maroon sweater looks really cozy.",
+      "georgian": "ეს მარუნის სვიტერი ძალიან მყუდროდ გამოიყურება.",
+      "transliteration": "Es marunis siviteri dzalian myudrod gamoikureba",
+      "category": "Colors",
+      "generated_at": "2027-01-02T15:49:19.357814"
+    },
+    {
+      "english": "These lilac flowers smell so sweet.",
+      "georgian": "ეს იასამნისფერი ყვავილები ისეთი ტკბილად სუნავს.",
+      "transliteration": "Es yasamisferi qvavili ise tkbila dsunavs",
+      "category": "Colors",
+      "generated_at": "2027-01-02T15:49:19.357832"
+    },
+    {
+      "english": "The lavender candles look so relaxing.",
+      "georgian": "ლავანდისფერი სანთლები ისე დამამშვიდებლად გამოიყურება.",
+      "transliteration": "Lavandisferi santlebi ise damamshvideblad gamoikureba",
+      "category": "Colors",
+      "generated_at": "2027-01-02T15:49:19.357834"
     }
   ],
-  "last_updated": "2027-01-02T07:00:15.848628"
+  "last_updated": "2027-01-02T15:49:19.357839"
 }
